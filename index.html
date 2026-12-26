@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>辐射安全考核刷题器 · 医用X射线诊断与介入放射学</title>
+  <style>
+    :root {
+      --bg: #f4f7f9;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-2: #475569;
+      --text-3: #64748b;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --primary-soft: #ccfbf1;
+      --primary-text: #134e4a;
+      --accent: #0369a1;
+      --accent-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: #d1fae5;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --warn: #d97706;
+      --warn-soft: #fef3c7;
+      --warn-border: #f59e0b;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.04);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --font-scale: 1;
+      --nav-h: 58px;
+      --mob-bar-h: 62px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #1e293b;
+      --surface-2: #0f172a;
+      --border: #334155;
+      --text: #f1f5f9;
+      --text-2: #cbd5e1;
+      --text-3: #94a3b8;
+      --primary: #14b8a6;
+      --primary-hover: #2dd4bf;
+      --primary-soft: rgba(20, 184, 166, 0.16);
+      --primary-text: #5eead4;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.16);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.16);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --warn-border: #d97706;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      font-size: calc(15px * var(--font-scale));
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+    button { cursor: pointer; border: none; background: none; }
+
+    /* Top Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      height: var(--nav-h);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 18px;
+      gap: 12px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 700; font-size: 1.05em; white-space: nowrap;
+      cursor: pointer;
+    }
+    .brand-icon {
+      width: 32px; height: 32px; border-radius: 9px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff; display: grid; place-items: center; font-size: 17px; flex-shrink: 0;
+    }
+    .brand-sub { font-size: 0.72em; color: var(--text-3); font-weight: 500; display: block; line-height: 1.1; }
+    .nav-tabs { display: flex; gap: 4px; align-items: center; }
+    .nav-tab {
+      padding: 7px 14px; border-radius: 9px; font-weight: 600; font-size: 0.92em;
+      color: var(--text-2); transition: 0.15s;
+    }
+    .nav-tab:hover { background: var(--surface-2); color: var(--text); }
+    .nav-tab.active { background: var(--primary-soft); color: var(--primary-text); }
+    .topbar-actions { display: flex; align-items: center; gap: 8px; }
+    .icon-btn {
+      width: 36px; height: 36px; border-radius: 9px;
+      display: grid; place-items: center; color: var(--text-2);
+      background: var(--surface-2); border: 1px solid var(--border);
+      transition: 0.15s;
+    }
+    .icon-btn:hover { color: var(--primary); border-color: var(--primary); }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px; margin: 0 auto;
+      padding: 18px 16px 32px;
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .section-title {
+      font-size: 1.05em; font-weight: 700; margin: 0 0 12px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #0f766e 0%, #0369a1 100%);
+      color: #fff; border-radius: var(--radius);
+      padding: 20px 22px; margin-bottom: 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 1.3em; }
+    .hero p { margin: 0; opacity: 0.9; font-size: 0.9em; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 9px 16px; border-radius: var(--radius-sm);
+      font-weight: 600; font-size: 0.92em; transition: 0.15s;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-white { background: #fff; color: #0f766e; }
+    .btn-white:hover { background: #f0fdfa; }
+    .btn-ghost-white { background: rgba(255,255,255,0.16); color: #fff; border-color: rgba(255,255,255,0.3); }
+    .btn-ghost-white:hover { background: rgba(255,255,255,0.26); }
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-warn { background: var(--warn-soft); color: var(--warn); border-color: var(--warn-border); }
+    .btn-sm { padding: 6px 11px; font-size: 0.84em; border-radius: 8px; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Module Cards */
+    .mod-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px;
+      box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .mod-card:hover { border-color: var(--primary); transform: translateY(-1px); }
+    .mod-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .mod-name { font-weight: 700; font-size: 1em; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 2px 8px; border-radius: 999px; font-size: 0.76em; font-weight: 600;
+      white-space: nowrap;
+    }
+    .badge-teal { background: var(--primary-soft); color: var(--primary-text); }
+    .badge-blue { background: var(--accent-soft); color: var(--accent); }
+    .badge-warn { background: var(--warn-soft); color: var(--warn); }
+    .badge-danger { background: var(--danger-soft); color: var(--danger); }
+    .badge-success { background: var(--success-soft); color: var(--success); }
+    .badge-neutral { background: var(--surface-2); color: var(--text-2); }
+
+    .progress-bar {
+      height: 7px; background: var(--surface-2); border-radius: 999px; overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%; background: var(--primary); border-radius: 999px; transition: width 0.3s;
+    }
+    .mod-meta { display: flex; justify-content: space-between; font-size: 0.82em; color: var(--text-3); }
+    .mod-btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
+
+    /* KPI Row */
+    .kpi {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 14px 16px;
+    }
+    .kpi-label { font-size: 0.82em; color: var(--text-3); }
+    .kpi-val { font-size: 1.55em; font-weight: 800; margin-top: 2px; }
+
+    /* Quiz Layout */
+    .quiz-layout {
+      display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px;
+      align-items: start;
+    }
+    .quiz-header-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 14px;
+      padding: 12px 16px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: var(--radius);
+    }
+    .timer-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      font-weight: 700; font-variant-numeric: tabular-nums;
+    }
+    .timer-pill.urgent { background: var(--danger-soft); color: var(--danger); animation: pulse 1s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.65} }
+
+    .q-meta {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      margin-bottom: 12px;
+    }
+    .q-stem {
+      font-size: 1.08em; font-weight: 600; line-height: 1.65;
+      margin-bottom: 14px; white-space: pre-wrap; word-break: break-word;
+    }
+    .stem-images {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;
+    }
+    .q-img {
+      max-width: 100%; max-height: 360px; object-fit: contain;
+      border-radius: 10px; border: 1px solid var(--border);
+      background: #fff; cursor: zoom-in; display: block;
+    }
+
+    /* Options */
+    .options-list { display: flex; flex-direction: column; gap: 10px; }
+    .options-list.grid-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .opt-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 12px 14px; border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border); background: var(--surface);
+      cursor: pointer; transition: 0.14s; text-align: left; width: 100%;
+    }
+    .opt-item:hover:not(.locked) { border-color: var(--primary); background: var(--surface-2); }
+    .opt-item.selected { border-color: var(--primary); background: var(--primary-soft); }
+    .opt-item.correct { border-color: var(--success); background: var(--success-soft); }
+    .opt-item.wrong { border-color: var(--danger); background: var(--danger-soft); }
+    .opt-item.missed { border-color: var(--success); border-style: dashed; background: var(--success-soft); }
+    .opt-key {
+      width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+      display: grid; place-items: center; font-weight: 700; font-size: 0.9em;
+      background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border);
+    }
+    .opt-item.selected .opt-key { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .opt-item.correct .opt-key { background: var(--success); color: #fff; border-color: var(--success); }
+    .opt-item.wrong .opt-key { background: var(--danger); color: #fff; border-color: var(--danger); }
+    .opt-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+    .opt-img {
+      max-width: 100%; max-height: 200px; object-fit: contain;
+      border-radius: 8px; border: 1px solid var(--border);
+      background: #fff; cursor: zoom-in; align-self: flex-start;
+    }
+
+    /* Explanation & Dispute Boxes */
+    .explain-box {
+      margin-top: 16px; padding: 14px 16px; border-radius: var(--radius-sm);
+      background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .explain-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 8px; font-weight: 700;
+    }
+    .dispute-box {
+      margin-top: 12px; padding: 12px 14px; border-radius: var(--radius-sm);
+      background: var(--warn-soft); border: 1px solid var(--warn-border);
+      font-size: 0.92em;
+    }
+    .dispute-title { font-weight: 700; color: var(--warn); margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
+
+    .note-box { margin-top: 12px; }
+    .note-input {
+      width: 100%; min-height: 62px; padding: 9px 12px;
+      border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface); resize: vertical;
+    }
+
+    /* Answer Sheet Sidebar */
+    .sheet-card { position: sticky; top: calc(var(--nav-h) + 14px); max-height: calc(100vh - var(--nav-h) - 28px); overflow-y: auto; }
+    .sheet-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+      margin-top: 10px;
+    }
+    .sheet-num {
+      height: 36px; border-radius: 8px; font-size: 0.84em; font-weight: 600;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2);
+      position: relative; display: grid; place-items: center;
+    }
+    .sheet-num.current { border: 2px solid var(--primary); color: var(--primary); font-weight: 800; }
+    .sheet-num.answered { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+    .sheet-num.correct { background: var(--success-soft); color: var(--success); border-color: var(--success); }
+    .sheet-num.partial { background: var(--warn-soft); color: var(--warn); border-color: var(--warn-border); }
+    .sheet-num.wrong { background: var(--danger-soft); color: var(--danger); border-color: var(--danger); }
+    .sheet-num.flagged::after {
+      content: ""; position: absolute; top: 3px; right: 3px;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--warn);
+    }
+
+    .quiz-footer-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
+    }
+
+    /* Search & Study Mode */
+    .search-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;
+    }
+    .input {
+      flex: 1; min-width: 180px; padding: 9px 12px;
+      border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .select {
+      padding: 9px 12px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(2, 6, 23, 0.9);
+      display: none; flex-direction: column; align-items: center; justify-content: center;
+      padding: 16px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-stage {
+      flex: 1; width: 100%; display: grid; place-items: center; overflow: auto;
+    }
+    .lightbox-stage img {
+      max-width: 95vw; max-height: 82vh; background: #fff; border-radius: 8px;
+      transition: transform 0.15s; transform-origin: center center;
+    }
+    .lightbox-bar {
+      display: flex; gap: 10px; margin-top: 12px;
+    }
+
+    /* Drawer / Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 80;
+      background: rgba(2, 6, 23, 0.55);
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); width: 100%; max-width: 540px;
+      max-height: 86vh; overflow-y: auto; padding: 20px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--text-3); font-weight: 600; background: var(--surface-2); }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #fff; padding: 9px 18px; border-radius: 999px;
+      font-size: 0.9em; font-weight: 600; z-index: 120;
+      opacity: 0; pointer-events: none; transition: opacity 0.2s;
+    }
+    .toast.show { opacity: 1; }
+
+    /* Mobile Bottom Tab Bar */
+    .mobile-nav {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      height: var(--mob-bar-h); background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding-bottom: env(safe-area-inset-bottom);
+      grid-template-columns: repeat(4, 1fr);
+    }
+    .mob-tab {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2px; font-size: 0.74em; font-weight: 600; color: var(--text-3);
+    }
+    .mob-tab.active { color: var(--primary); }
+    .mob-tab span.ico { font-size: 1.35em; line-height: 1; }
+
+    /* Mobile Responsive */
+    @media (max-width: 900px) {
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-2 { grid-template-columns: 1fr; }
+      .quiz-layout { grid-template-columns: 1fr; }
+      .sheet-card { display: none; }
+      .nav-tabs { display: none; }
+      .mobile-nav { display: grid; }
+      .container { padding: 12px 12px calc(var(--mob-bar-h) + 24px); }
+      .options-list.grid-opts { grid-template-columns: 1fr; }
+      .brand-sub { display: none; }
+      .quiz-footer-bar {
+        position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+        margin: 0; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: var(--surface); border-top: 1px solid var(--border);
+      }
+      body.in-quiz .mobile-nav { display: none; }
+      body.in-quiz .container { padding-bottom: 84px; }
+    }
+
+    .hidden { display: none !important; }
+    .muted { color: var(--text-3); font-size: 0.88em; }
+    .mt-2 { margin-top: 10px; }
+    .mt-3 { margin-top: 16px; }
+    .flex-between { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .flex-gap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .switch-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 12px 0; border-bottom: 1px solid var(--border);
+    }
+    .switch-row:last-child { border-bottom: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" onclick="app.go('home')">
+      <div class="brand-icon">☢</div>
+      <div>
+        辐射安全考核刷题器
+        <span class="brand-sub">2022版 · 医用X射线诊断与介入放射学（634题含解析）</span>
+      </div>
+    </div>
+    <nav class="nav-tabs" id="desktopNav">
+      <button class="nav-tab active" data-tab="home" onclick="app.go('home')">题库刷题</button>
+      <button class="nav-tab" data-tab="mistakes" onclick="app.go('mistakes')">错题与收藏</button>
+      <button class="nav-tab" data-tab="history" onclick="app.go('history')">历史成绩</button>
+      <button class="nav-tab" data-tab="settings" onclick="app.go('settings')">设置与同步</button>
+    </nav>
+    <div class="topbar-actions">
+      <button class="icon-btn" title="切换深浅色主题" onclick="app.toggleTheme()" id="themeBtn">🌙</button>
+    </div>
+  </header>
+
+  <main class="container" id="appRoot">
+    <div class="card" style="text-align:center; padding:48px 20px;">
+      <div style="font-size:2em; margin-bottom:8px;">☢</div>
+      <div style="font-weight:700; margin-bottom:6px;">正在载入 634 道辐射安全考核题库...</div>
+      <div class="muted">支持本地双击打开与网页部署双模式</div>
+    </div>
+  </main>
+
+  <nav class="mobile-nav" id="mobileNav">
+    <button class="mob-tab active" data-tab="home" onclick="app.go('home')"><span class="ico">📚</span>刷题</button>
+    <button class="mob-tab" data-tab="mistakes" onclick="app.go('mistakes')"><span class="ico">📝</span>错题本</button>
+    <button class="mob-tab" data-tab="history" onclick="app.go('history')"><span class="ico">📊</span>成绩</button>
+    <button class="mob-tab" data-tab="settings" onclick="app.go('settings')"><span class="ico">⚙️</span>设置</button>
+  </nav>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) app.closeLightbox()">
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="题目大图" />
+    </div>
+    <div class="lightbox-bar">
+      <button class="btn btn-ghost-white btn-sm" onclick="app.zoomLightbox(-0.25)">缩小 −</button>
+      <button class="btn btn-ghost-white btn-sm" onclick="app.zoomLightbox(0)">还原 100%</button>
+      <button class="btn btn-ghost-white btn-sm" onclick="app.zoomLightbox(0.25)">放大 +</button>
+      <button class="btn btn-white btn-sm" onclick="app.closeLightbox()">关闭</button>
+    </div>
+  </div>
+
+  <!-- Sheet / Custom Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this) app.closeModal()">
+    <div class="modal-box" id="modalBox"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Optional local file:// fallback bundle -->
+  <script src="./questions_data.js"></script>
+  <script>
+  (function () {
+    const STORAGE_KEY = "rad_safety_quiz_v2_state";
+    const DEFAULT_STATE = {
+      theme: "light",
+      fontScale: 1,
+      shuffleOptions: false,
+      autoNext: false,
+      autoRemoveStreak: 2,
+      useSuggestedAnswer: false, // 默认按官方答案判分
+      progress: {},        // qid -> { attempts, wrongCount, correctStreak, lastAnswer, lastCorrect, updatedAt }
+      mistakes: {},        // qid -> { wrongCount, streak, addedAt }
+      favorites: {},       // qid -> true
+      notes: {},           // qid -> string
+      bookmarks: {},       // moduleKey -> index
+      examHistory: []      // [{ id, date, durationSec, totalScore, maxScore, passed, subjectStats, items: [...] }]
+    };
+
+    const MODULES = [
+      { key: "law", title: "核技术利用辐射安全法律法规", badge: "占考纲 30%", filter: q => q.exam_subject_code === "law" },
+      { key: "base_text", title: "电离辐射安全与防护基础（文字库）", badge: "基础共占 30%", filter: q => q.category === "电离辐射安全与防护基础" },
+      { key: "base_img", title: "电离辐射安全与防护基础（图片题）", badge: "204 道图题", filter: q => q.category === "电离辐射安全与防护基础-图片题" },
+      { key: "practice", title: "专业实务（医用X射线与介入）", badge: "占考纲 40%", filter: q => q.exam_subject_code === "practice" }
+    ];
+
+    const DISPUTE_LABELS = {
+      factual_error: "事实性/命题错误",
+      regulation_updated: "法规/标准已更新",
+      standard_divergence: "标准口径差异"
+    };
+
+    const app = {
+      bank: null,
+      questions: [],
+      qById: {},
+      state: null,
+      view: "home",
+      session: null,
+      reviewExam: null,
+      studyFilter: { q: "", cat: "all", type: "all", onlyImg: false, onlyDispute: false },
+      mistakeTab: "mistakes",
+      mistakeCat: "all",
+      lightboxScale: 1,
+      timerId: null,
+      touchStartX: null,
+      touchStartY: null,
+
+      async init() {
+        this.loadState();
+        this.applyAppearance();
+        await this.loadQuestionBank();
+        this.bindGlobalEvents();
+        this.render();
+      },
+
+      loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          this.state = raw ? Object.assign({}, DEFAULT_STATE, JSON.parse(raw)) : JSON.parse(JSON.stringify(DEFAULT_STATE));
+        } catch (e) {
+          this.state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+        }
+      },
+
+      saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+        } catch (e) {
+          this.toast("本地存储空间不足，请导出备份");
+        }
+      },
+
+      applyAppearance() {
+        document.documentElement.setAttribute("data-theme", this.state.theme);
+        document.documentElement.style.setProperty("--font-scale", String(this.state.fontScale || 1));
+        const btn = document.getElementById("themeBtn");
+        if (btn) btn.textContent = this.state.theme === "dark" ? "☀️" : "🌙";
+      },
+
+      toggleTheme() {
+        this.state.theme = this.state.theme === "dark" ? "light" : "dark";
+        this.saveState();
+        this.applyAppearance();
+      },
+
+      async loadQuestionBank() {
+        // 1. Try fetch when served over http(s) so replacing JSON takes effect immediately
+        if (location.protocol.startsWith("http")) {
+          try {
+            const resp = await fetch("./questions_classified_with_analysis.json", { cache: "no-store" });
+            if (resp.ok) {
+              const data = await resp.json();
+              this.setBankData(data);
+              return;
+            }
+          } catch (e) { /* fallback below */ }
+        }
+        // 2. Fallback to questions_data.js (works seamlessly on file:// double-click!)
+        if (window.__QUESTION_BANK_DATA__ && Array.isArray(window.__QUESTION_BANK_DATA__.questions)) {
+          this.setBankData(window.__QUESTION_BANK_DATA__);
+          return;
+        }
+        // 3. Last resort: try fetch even on file://
+        try {
+          const resp = await fetch("./questions_classified_with_analysis.json");
+          if (resp.ok) {
+            this.setBankData(await resp.json());
+            return;
+          }
+        } catch (e) {}
+      },
+
+      setBankData(data) {
+        this.bank = data;
+        this.questions = data.questions || [];
+        this.qById = {};
+        for (const q of this.questions) {
+          this.qById[q.id] = q;
+        }
+      },
+
+      bindGlobalEvents() {
+        document.addEventListener("keydown", (e) => {
+          if (document.getElementById("lightbox").classList.contains("open")) {
+            if (e.key === "Escape") this.closeLightbox();
+            return;
+          }
+          if (document.getElementById("modalBackdrop").classList.contains("open")) {
+            if (e.key === "Escape") this.closeModal();
+            return;
+          }
+          if (this.view !== "quiz" || !this.session) return;
+          const tag = (e.target && e.target.tagName || "").toLowerCase();
+          if (tag === "textarea" || tag === "input") return;
+
+          const k = e.key.toUpperCase();
+          const numMap = { "1": "A", "2": "B", "3": "C", "4": "D", "5": "E" };
+          const optLetter = numMap[k] || (["A", "B", "C", "D", "E"].includes(k) ? k : null);
+          if (optLetter) {
+            this.selectOptionByDisplayKey(optLetter);
+          } else if (e.key === "ArrowLeft") {
+            this.moveQuestion(-1);
+          } else if (e.key === "ArrowRight") {
+            this.moveQuestion(1);
+          } else if (e.key === "Enter") {
+            e.preventDefault();
+            this.submitOrNext();
+          } else if (k === "F") {
+            this.toggleFavorite(this.currentQ().id);
+          } else if (k === "M") {
+            this.toggleFlag();
+          }
+        });
+
+        // Mobile swipe left/right inside quiz
+        document.addEventListener("touchstart", (e) => {
+          if (this.view !== "quiz" || !e.touches || e.touches.length !== 1) return;
+          this.touchStartX = e.touches[0].clientX;
+          this.touchStartY = e.touches[0].clientY;
+        }, { passive: true });
+
+        document.addEventListener("touchend", (e) => {
+          if (this.view !== "quiz" || this.touchStartX === null || !e.changedTouches) return;
+          const dx = e.changedTouches[0].clientX - this.touchStartX;
+          const dy = e.changedTouches[0].clientY - this.touchStartY;
+          this.touchStartX = null; this.touchStartY = null;
+          if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+            this.moveQuestion(dx < 0 ? 1 : -1);
+          }
+        }, { passive: true });
+      },
+
+      go(tab) {
+        if (this.view === "quiz" && this.session && this.session.mode === "exam" && !this.session.finished) {
+          if (!confirm("模拟考正在进行中，离开将放弃本次未交卷的进度，确定离开吗？")) return;
+          this.stopTimer();
+        }
+        this.stopTimer();
+        this.view = tab;
+        this.reviewExam = null;
+        document.body.classList.remove("in-quiz");
+        this.updateNavActive(tab);
+        this.render();
+        window.scrollTo({ top: 0, behavior: "instant" });
+      },
+
+      updateNavActive(tab) {
+        document.querySelectorAll(".nav-tab, .mob-tab").forEach(el => {
+          el.classList.toggle("active", el.getAttribute("data-tab") === tab);
+        });
+      },
+
+      getTargetAnswer(q) {
+        if (this.state.useSuggestedAnswer && q.answer_dispute && Array.isArray(q.answer_dispute.suggested_answer) && q.answer_dispute.suggested_answer.length) {
+          return q.answer_dispute.suggested_answer;
+        }
+        return q.answer;
+      },
+
+      isMulti(q) {
+        return q.question_type === "multi_choice" || q.question_type === "multiple_choice";
+      },
+
+      scoreQuestion(q, selectedArr) {
+        const ans = this.getTargetAnswer(q);
+        const sel = Array.from(new Set(selectedArr || [])).sort();
+        const target = Array.from(new Set(ans)).sort();
+        if (!sel.length) return { score: 0, maxScore: this.isMulti(q) ? 4 : 2, status: "wrong" };
+
+        if (!this.isMulti(q)) {
+          const ok = sel.length === 1 && sel[0] === target[0];
+          return { score: ok ? 2 : 0, maxScore: 2, status: ok ? "correct" : "wrong" };
+        }
+        // Multi-choice exact national rule:
+        // All right = 4; subset of right (no wrong) = sel.length * 1; any wrong = 0
+        const hasWrong = sel.some(x => !target.includes(x));
+        if (hasWrong) return { score: 0, maxScore: 4, status: "wrong" };
+        if (sel.length === target.length) return { score: 4, maxScore: 4, status: "correct" };
+        return { score: sel.length, maxScore: 4, status: "partial" };
+      },
+
+      // ---------- Starting Sessions ----------
+      startModule(modKey, onlyUnanswered = false) {
+        const mod = MODULES.find(m => m.key === modKey);
+        if (!mod) return;
+        let list = this.questions.filter(mod.filter);
+        if (onlyUnanswered) {
+          list = list.filter(q => !this.state.progress[q.id]);
+          if (!list.length) { this.toast("该模块全部题目均已做过！"); return; }
+        }
+        const startIdx = onlyUnanswered ? 0 : Math.min(this.state.bookmarks[modKey] || 0, Math.max(0, list.length - 1));
+        this.startSession({
+          mode: "practice",
+          title: mod.title + (onlyUnanswered ? "（未做题）" : ""),
+          bookmarkKey: onlyUnanswered ? null : modKey,
+          questions: list,
+          startIndex: startIdx
+        });
+      },
+
+      startDisputePractice() {
+        const list = this.questions.filter(q => q.answer_dispute && q.answer_dispute.has_dispute);
+        if (!list.length) { this.toast("当前题库无异议标注题"); return; }
+        this.startSession({ mode: "practice", title: "异议与新规标注专题（14题）", questions: list, startIndex: 0 });
+      },
+
+      startMistakesPractice(filterCat = "all") {
+        let ids = Object.keys(this.state.mistakes);
+        let list = ids.map(id => this.qById[id]).filter(Boolean);
+        if (filterCat !== "all") list = list.filter(q => q.exam_subject_code === filterCat);
+        if (!list.length) { this.toast("当前筛选下没有错题"); return; }
+        // Prioritize highest wrongCount
+        list.sort((a, b) => (this.state.mistakes[b.id].wrongCount || 0) - (this.state.mistakes[a.id].wrongCount || 0));
+        this.startSession({ mode: "practice", title: `错题强化重练（${list.length}题）`, questions: list, startIndex: 0 });
+      },
+
+      startFavoritesPractice() {
+        const list = Object.keys(this.state.favorites).map(id => this.qById[id]).filter(Boolean);
+        if (!list.length) { this.toast("收藏夹还是空的"); return; }
+        this.startSession({ mode: "practice", title: `收藏题专练（${list.length}题）`, questions: list, startIndex: 0 });
+      },
+
+      openCustomPracticeModal() {
+        const html = `
+          <div class="section-title">自定义随机专项练习</div>
+          <div style="display:flex; flex-direction:column; gap:12px;">
+            <div>
+              <div class="muted" style="margin-bottom:6px;">选择科目范围</div>
+              <div class="flex-gap">
+                <label class="badge badge-neutral" style="padding:6px 10px; cursor:pointer;"><input type="checkbox" id="cp_law" checked> 法律法规 (133)</label>
+                <label class="badge badge-neutral" style="padding:6px 10px; cursor:pointer;"><input type="checkbox" id="cp_base_text" checked> 基础文字 (206)</label>
+                <label class="badge badge-neutral" style="padding:6px 10px; cursor:pointer;"><input type="checkbox" id="cp_base_img" checked> 基础图片 (204)</label>
+                <label class="badge badge-neutral" style="padding:6px 10px; cursor:pointer;"><input type="checkbox" id="cp_practice" checked> 专业实务 (91)</label>
+              </div>
+            </div>
+            <div class="grid-2">
+              <div>
+                <div class="muted" style="margin-bottom:4px;">题型筛选</div>
+                <select class="select" id="cp_type" style="width:100%;">
+                  <option value="all">全部题型（单选+多选）</option>
+                  <option value="single">仅单选题</option>
+                  <option value="multi">仅多选题</option>
+                </select>
+              </div>
+              <div>
+                <div class="muted" style="margin-bottom:4px;">抽题数量</div>
+                <select class="select" id="cp_count" style="width:100%;">
+                  <option value="20">20 题（快速练）</option>
+                  <option value="50" selected>50 题（标准量）</option>
+                  <option value="100">100 题（高强度）</option>
+                  <option value="999">全部符合条件题目</option>
+                </select>
+              </div>
+            </div>
+            <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
+              <input type="checkbox" id="cp_only_img"> 仅抽取含图片题目（224题）
+            </label>
+            <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
+              <input type="checkbox" id="cp_only_new"> 仅抽取未做过的新题
+            </label>
+            <div class="flex-between mt-2">
+              <button class="btn btn-outline" onclick="app.closeModal()">取消</button>
+              <button class="btn btn-primary" onclick="app.launchCustomPractice()">开始随机练习</button>
+            </div>
+          </div>`;
+        this.openModal(html);
+      },
+
+      launchCustomPractice() {
+        const useLaw = document.getElementById("cp_law").checked;
+        const useBaseText = document.getElementById("cp_base_text").checked;
+        const useBaseImg = document.getElementById("cp_base_img").checked;
+        const usePrac = document.getElementById("cp_practice").checked;
+        const type = document.getElementById("cp_type").value;
+        const count = parseInt(document.getElementById("cp_count").value, 10);
+        const onlyImg = document.getElementById("cp_only_img").checked;
+        const onlyNew = document.getElementById("cp_only_new").checked;
+
+        let pool = this.questions.filter(q => {
+          if (q.exam_subject_code === "law" && !useLaw) return false;
+          if (q.category === "电离辐射安全与防护基础" && !useBaseText) return false;
+          if (q.category === "电离辐射安全与防护基础-图片题" && !useBaseImg) return false;
+          if (q.exam_subject_code === "practice" && !usePrac) return false;
+          if (type === "single" && this.isMulti(q)) return false;
+          if (type === "multi" && !this.isMulti(q)) return false;
+          if (onlyImg && !q.has_image) return false;
+          if (onlyNew && this.state.progress[q.id]) return false;
+          return true;
+        });
+
+        if (!pool.length) { this.toast("没有符合条件的题目"); return; }
+        pool = this.shuffle(pool).slice(0, count);
+        this.closeModal();
+        this.startSession({ mode: "practice", title: `随机专项练（${pool.length}题）`, questions: pool, startIndex: 0 });
+      },
+
+      startMockExam() {
+        // Strict National Exam Blueprint:
+        // Law (30%): 12 single + 3 multi = 15 (36 pts)
+        // Base (30%): 12 single + 3 multi = 15 (36 pts)
+        // Practice (40%): 16 single + 4 multi = 20 (48 pts)
+        // Total: 40 single * 2 + 10 multi * 4 = 120 pts, 45 min, 90 pass
+        // Constraints: duplicate_image_group max 1 per paper, soft image cap <= 15 (30%)
+        const usedDupGroups = new Set();
+        let imgCount = 0;
+        const MAX_IMG = 15;
+
+        const pick = (subjectCode, multi, need) => {
+          const candidates = this.shuffle(this.questions.filter(q =>
+            q.exam_subject_code === subjectCode && this.isMulti(q) === multi
+          ));
+          const chosen = [];
+          const deferred = [];
+          for (const q of candidates) {
+            if (chosen.length >= need) break;
+            if (q.duplicate_image_group && usedDupGroups.has(q.duplicate_image_group)) continue;
+            if (q.has_image && imgCount >= MAX_IMG) {
+              deferred.push(q);
+              continue;
+            }
+            chosen.push(q);
+            if (q.duplicate_image_group) usedDupGroups.add(q.duplicate_image_group);
+            if (q.has_image) imgCount++;
+          }
+          // Fill remaining if soft image cap was tight
+          for (const q of deferred) {
+            if (chosen.length >= need) break;
+            if (q.duplicate_image_group && usedDupGroups.has(q.duplicate_image_group)) continue;
+            chosen.push(q);
+            if (q.duplicate_image_group) usedDupGroups.add(q.duplicate_image_group);
+          }
+          return chosen;
+        };
+
+        const singles = [
+          ...pick("law", false, 12),
+          ...pick("base", false, 12),
+          ...pick("practice", false, 16)
+        ];
+        const multis = [
+          ...pick("law", true, 3),
+          ...pick("base", true, 3),
+          ...pick("practice", true, 4)
+        ];
+        const paper = [...singles, ...multis];
+
+        this.startSession({
+          mode: "exam",
+          title: "全真模拟考试（120分 / 45分钟）",
+          questions: paper,
+          startIndex: 0,
+          durationSec: 45 * 60
+        });
+      },
+
+      startSession({ mode, title, bookmarkKey = null, questions, startIndex = 0, durationSec = 0 }) {
+        this.stopTimer();
+        const optionOrders = {};
+        for (const q of questions) {
+          const keys = Object.keys(q.options || {});
+          optionOrders[q.id] = this.state.shuffleOptions ? this.shuffle(keys) : keys;
+        }
+        this.session = {
+          mode,
+          title,
+          bookmarkKey,
+          questions,
+          index: startIndex,
+          answers: {},     // qid -> [origOptionKeys]
+          submitted: {},   // qid -> { score, maxScore, status } (practice mode)
+          flags: {},       // qid -> true
+          optionOrders,
+          startTime: Date.now(),
+          remainSec: durationSec,
+          finished: false,
+          examRecord: null
+        };
+        this.view = "quiz";
+        document.body.classList.add("in-quiz");
+        if (mode === "exam") {
+          this.timerId = setInterval(() => {
+            if (!this.session || this.session.finished) { this.stopTimer(); return; }
+            this.session.remainSec--;
+            const el = document.getElementById("examTimer");
+            if (el) {
+              el.textContent = "⏱ " + this.formatTime(this.session.remainSec);
+              if (this.session.remainSec <= 300) el.classList.add("urgent");
+            }
+            if (this.session.remainSec <= 0) {
+              this.finishExam(true);
+            }
+          }, 1000);
+        }
+        this.render();
+        window.scrollTo({ top: 0, behavior: "instant" });
+      },
+
+      stopTimer() {
+        if (this.timerId) { clearInterval(this.timerId); this.timerId = null; }
+      },
+
+      currentQ() {
+        return this.session ? this.session.questions[this.session.index] : null;
+      },
+
+      selectOptionByDisplayKey(displayLetter) {
+        const q = this.currentQ();
+        if (!q) return;
+        const order = this.session.optionOrders[q.id] || Object.keys(q.options);
+        const idx = ["A", "B", "C", "D", "E"].indexOf(displayLetter);
+        if (idx >= 0 && idx < order.length) {
+          this.toggleOption(order[idx]);
+        }
+      },
+
+      toggleOption(origKey) {
+        const s = this.session;
+        const q = this.currentQ();
+        if (!q) return;
+        if (s.mode === "practice" && s.submitted[q.id]) return;
+        if (s.mode === "exam" && s.finished) return;
+
+        const cur = s.answers[q.id] ? [...s.answers[q.id]] : [];
+        if (!this.isMulti(q)) {
+          s.answers[q.id] = [origKey];
+          if (s.mode === "practice") {
+            this.submitCurrentPractice();
+            return;
+          }
+        } else {
+          const i = cur.indexOf(origKey);
+          if (i >= 0) cur.splice(i, 1); else cur.push(origKey);
+          s.answers[q.id] = cur;
+        }
+        this.render();
+      },
+
+      submitCurrentPractice() {
+        const s = this.session;
+        const q = this.currentQ();
+        if (!q || s.submitted[q.id]) return;
+        const sel = s.answers[q.id] || [];
+        if (!sel.length) { this.toast("请先选择选项"); return; }
+
+        const res = this.scoreQuestion(q, sel);
+        s.submitted[q.id] = res;
+        this.recordAttempt(q, sel, res);
+        this.render();
+
+        if (this.state.autoNext && res.status === "correct" && s.index < s.questions.length - 1) {
+          setTimeout(() => {
+            if (this.session === s && s.index < s.questions.length - 1) {
+              this.moveQuestion(1);
+            }
+          }, 550);
+        }
+      },
+
+      submitOrNext() {
+        const s = this.session;
+        const q = this.currentQ();
+        if (!q) return;
+        if (s.mode === "practice" && !s.submitted[q.id] && (s.answers[q.id] || []).length) {
+          this.submitCurrentPractice();
+        } else {
+          this.moveQuestion(1);
+        }
+      },
+
+      recordAttempt(q, selected, res) {
+        const isCorrect = res.status === "correct";
+        const p = this.state.progress[q.id] || { attempts: 0, wrongCount: 0, correctStreak: 0 };
+        p.attempts++;
+        p.lastAnswer = selected;
+        p.lastCorrect = isCorrect;
+        p.updatedAt = Date.now();
+
+        if (isCorrect) {
+          p.correctStreak = (p.correctStreak || 0) + 1;
+          if (this.state.mistakes[q.id]) {
+            this.state.mistakes[q.id].streak = (this.state.mistakes[q.id].streak || 0) + 1;
+            const threshold = this.state.autoRemoveStreak || 0;
+            if (threshold > 0 && this.state.mistakes[q.id].streak >= threshold) {
+              delete this.state.mistakes[q.id];
+              this.toast(`连续答对 ${threshold} 次，已自动移出错题本`);
+            }
+          }
+        } else {
+          p.wrongCount = (p.wrongCount || 0) + 1;
+          p.correctStreak = 0;
+          const m = this.state.mistakes[q.id] || { wrongCount: 0, streak: 0, addedAt: Date.now() };
+          m.wrongCount++;
+          m.streak = 0;
+          this.state.mistakes[q.id] = m;
+        }
+        this.state.progress[q.id] = p;
+        this.saveState();
+      },
+
+      moveQuestion(delta) {
+        const s = this.session;
+        if (!s) return;
+        const next = s.index + delta;
+        if (next < 0 || next >= s.questions.length) return;
+        s.index = next;
+        if (s.bookmarkKey) {
+          this.state.bookmarks[s.bookmarkKey] = next;
+          this.saveState();
+        }
+        this.render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+
+      jumpTo(idx) {
+        const s = this.session;
+        if (!s || idx < 0 || idx >= s.questions.length) return;
+        s.index = idx;
+        if (s.bookmarkKey) {
+          this.state.bookmarks[s.bookmarkKey] = idx;
+          this.saveState();
+        }
+        this.closeModal();
+        this.render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+
+      toggleFlag() {
+        const q = this.currentQ();
+        if (!q || !this.session) return;
+        if (this.session.flags[q.id]) delete this.session.flags[q.id];
+        else this.session.flags[q.id] = true;
+        this.render();
+      },
+
+      toggleFavorite(qid) {
+        if (this.state.favorites[qid]) {
+          delete this.state.favorites[qid];
+          this.toast("已取消收藏");
+        } else {
+          this.state.favorites[qid] = true;
+          this.toast("已加入收藏夹");
+        }
+        this.saveState();
+        this.render();
+      },
+
+      saveNote(qid, text) {
+        const trimmed = (text || "").trim();
+        if (trimmed) this.state.notes[qid] = trimmed;
+        else delete this.state.notes[qid];
+        this.saveState();
+      },
+
+      removeMistake(qid) {
+        delete this.state.mistakes[qid];
+        this.saveState();
+        this.toast("已移出错题本");
+        this.render();
+      },
+
+      confirmFinishExam() {
+        const s = this.session;
+        if (!s || s.finished) return;
+        const answeredCount = s.questions.filter(q => (s.answers[q.id] || []).length > 0).length;
+        const unanswered = s.questions.length - answeredCount;
+        const msg = unanswered > 0
+          ? `还有 ${unanswered} 道题未作答，确定现在交卷并评分吗？`
+          : `全部 ${s.questions.length} 题已作答，确定交卷并评分吗？`;
+        if (confirm(msg)) this.finishExam(false);
+      },
+
+      finishExam(timeout = false) {
+        const s = this.session;
+        if (!s || s.finished) return;
+        this.stopTimer();
+        s.finished = true;
+
+        const elapsedSec = Math.min(45 * 60, Math.round((Date.now() - s.startTime) / 1000));
+        let totalScore = 0;
+        const maxScore = 120;
+        const subjectStats = {
+          law: { name: "法律法规", score: 0, max: 0, correct: 0, total: 0 },
+          base: { name: "防护基础", score: 0, max: 0, correct: 0, total: 0 },
+          practice: { name: "专业实务", score: 0, max: 0, correct: 0, total: 0 }
+        };
+        const items = [];
+
+        for (const q of s.questions) {
+          const sel = s.answers[q.id] || [];
+          const res = this.scoreQuestion(q, sel);
+          s.submitted[q.id] = res;
+          this.recordAttempt(q, sel, res);
+
+          totalScore += res.score;
+          const st = subjectStats[q.exam_subject_code] || subjectStats.base;
+          st.score += res.score;
+          st.max += res.maxScore;
+          st.total++;
+          if (res.status === "correct") st.correct++;
+
+          items.push({
+            id: q.id,
+            selected: sel,
+            targetAnswer: this.getTargetAnswer(q),
+            score: res.score,
+            maxScore: res.maxScore,
+            status: res.status
+          });
+        }
+
+        const record = {
+          id: "EX-" + Date.now(),
+          date: new Date().toISOString(),
+          durationSec: elapsedSec,
+          totalScore,
+          maxScore,
+          passed: totalScore >= 90,
+          timeout,
+          subjectStats,
+          items
+        };
+        s.examRecord = record;
+        this.state.examHistory.unshift(record);
+        if (this.state.examHistory.length > 100) this.state.examHistory.length = 100;
+        this.saveState();
+        this.toast(timeout ? "考试时间到，已自动交卷" : "交卷成功！");
+        this.render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      },
+
+      openExamReview(examId, onlyWrong = false) {
+        const rec = this.state.examHistory.find(e => e.id === examId);
+        if (!rec) return;
+        let items = rec.items;
+        if (onlyWrong) items = items.filter(it => it.status !== "correct");
+        if (!items.length) { this.toast("本次考试全对，没有错题！"); return; }
+
+        const qs = items.map(it => this.qById[it.id]).filter(Boolean);
+        const answers = {};
+        const submitted = {};
+        const optionOrders = {};
+        for (const it of items) {
+          const q = this.qById[it.id];
+          if (!q) continue;
+          answers[it.id] = it.selected || [];
+          submitted[it.id] = { score: it.score, maxScore: it.maxScore, status: it.status };
+          optionOrders[it.id] = Object.keys(q.options || {});
+        }
+        this.session = {
+          mode: "exam",
+          title: `历史试卷复盘（${rec.totalScore}/${rec.maxScore}分${onlyWrong ? " · 仅错题" : ""}）`,
+          questions: qs,
+          index: 0,
+          answers,
+          submitted,
+          flags: {},
+          optionOrders,
+          startTime: Date.now(),
+          remainSec: 0,
+          finished: true,
+          examRecord: null
+        };
+        this.view = "quiz";
+        document.body.classList.add("in-quiz");
+        this.render();
+      },
+
+      // ---------- Lightbox & Modal ----------
+      openLightbox(src) {
+        this.lightboxScale = 1;
+        const img = document.getElementById("lightboxImg");
+        img.src = src;
+        img.style.transform = "scale(1)";
+        document.getElementById("lightbox").classList.add("open");
+      },
+      zoomLightbox(delta) {
+        this.lightboxScale = delta === 0 ? 1 : Math.max(0.5, Math.min(3.5, this.lightboxScale + delta));
+        document.getElementById("lightboxImg").style.transform = `scale(${this.lightboxScale})`;
+      },
+      closeLightbox() {
+        document.getElementById("lightbox").classList.remove("open");
+      },
+      openModal(html) {
+        document.getElementById("modalBox").innerHTML = html;
+        document.getElementById("modalBackdrop").classList.add("open");
+      },
+      closeModal() {
+        document.getElementById("modalBackdrop").classList.remove("open");
+      },
+      openSheetModal() {
+        if (!this.session) return;
+        this.openModal(`
+          <div class="section-title">
+            <span>答题卡（${this.session.index + 1} / ${this.session.questions.length}）</span>
+            <button class="btn btn-outline btn-sm" onclick="app.closeModal()">关闭</button>
+          </div>
+          ${this.renderSheetGridHtml()}
+        `);
+      },
+
+      toast(msg) {
+        const el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(this._toastTimer);
+        this._toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+      },
+
+      // ---------- Data Export / Import ----------
+      exportProgress() {
+        const payload = {
+          exportedAt: new Date().toISOString(),
+          app: "radiation_safety_quiz_v2",
+          state: this.state
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `辐射安全刷题记录_${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+        this.toast("已导出学习记录 JSON");
+      },
+
+      importProgress(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            const st = parsed.state || parsed;
+            if (!st || typeof st !== "object" || !("progress" in st)) {
+              this.toast("文件格式不正确，请选择导出的学习记录 JSON");
+              return;
+            }
+            this.state = Object.assign({}, DEFAULT_STATE, st);
+            this.saveState();
+            this.applyAppearance();
+            this.toast("学习记录导入恢复成功！");
+            this.render();
+          } catch (e) {
+            this.toast("JSON 解析失败：" + e.message);
+          }
+        };
+        reader.readAsText(file, "utf-8");
+      },
+
+      importCustomBank(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            if (!Array.isArray(parsed.questions)) {
+              this.toast("题库 JSON 缺少 questions 数组");
+              return;
+            }
+            this.setBankData(parsed);
+            this.toast(`已成功载入自定义题库（${parsed.questions.length} 题）`);
+            this.render();
+          } catch (e) {
+            this.toast("题库 JSON 解析失败");
+          }
+        };
+        reader.readAsText(file, "utf-8");
+      },
+
+      clearAllData() {
+        if (!confirm("确定清空全部刷题进度、错题本、收藏夹和历史成绩吗？建议先导出备份！")) return;
+        this.state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+        this.saveState();
+        this.applyAppearance();
+        this.toast("本地记录已全部清空");
+        this.render();
+      },
+
+      // ---------- Helpers ----------
+      shuffle(arr) {
+        const a = [...arr];
+        for (let i = a.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      },
+      esc(str) {
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      },
+      formatTime(sec) {
+        const s = Math.max(0, sec | 0);
+        const m = String(Math.floor(s / 60)).padStart(2, "0");
+        const r = String(s % 60).padStart(2, "0");
+        return `${m}:${r}`;
+      },
+      formatDate(iso) {
+        try {
+          const d = new Date(iso);
+          return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+        } catch { return iso; }
+      },
+
+      // ---------- Render Router ----------
+      render() {
+        const root = document.getElementById("appRoot");
+        if (!this.questions.length) {
+          root.innerHTML = `
+            <div class="card" style="text-align:center; padding:36px 20px;">
+              <h2>未能自动加载题库文件</h2>
+              <p class="muted">请确保 <code>questions_classified_with_analysis.json</code> 与 <code>questions_data.js</code> 位于本页面同级目录，或点击下方手动选择 JSON 文件载入。</p>
+              <label class="btn btn-primary mt-2" style="cursor:pointer;">
+                选择本地题库 JSON
+                <input type="file" accept=".json" style="display:none" onchange="app.importCustomBank(this.files[0])">
+              </label>
+            </div>`;
+          return;
+        }
+        if (this.view === "home") root.innerHTML = this.renderHome();
+        else if (this.view === "study") root.innerHTML = this.renderStudy();
+        else if (this.view === "quiz") root.innerHTML = this.renderQuiz();
+        else if (this.view === "mistakes") root.innerHTML = this.renderMistakes();
+        else if (this.view === "history") root.innerHTML = this.renderHistory();
+        else if (this.view === "settings") root.innerHTML = this.renderSettings();
+      },
+
+      renderHome() {
+        const total = this.questions.length;
+        const done = Object.keys(this.state.progress).length;
+        const mistakeCnt = Object.keys(this.state.mistakes).length;
+        const examCnt = this.state.examHistory.length;
+        const bestScore = examCnt ? Math.max(...this.state.examHistory.map(e => e.totalScore)) : "—";
+        const disputeCnt = this.questions.filter(q => q.answer_dispute && q.answer_dispute.has_dispute).length;
+
+        const modCards = MODULES.map(m => {
+          const qs = this.questions.filter(m.filter);
+          const mDone = qs.filter(q => this.state.progress[q.id]).length;
+          const pct = qs.length ? Math.round((mDone / qs.length) * 100) : 0;
+          const bm = this.state.bookmarks[m.key] || 0;
+          return `
+            <div class="mod-card">
+              <div class="mod-head">
+                <div class="mod-name">${this.esc(m.title)}</div>
+                <span class="badge badge-teal">${m.badge}</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+              <div class="mod-meta">
+                <span>已练 ${mDone} / ${qs.length} 题（${pct}%）</span>
+                <span>断点：第 ${bm + 1} 题</span>
+              </div>
+              <div class="mod-btns">
+                <button class="btn btn-primary btn-sm" onclick="app.startModule('${m.key}', false)">${bm > 0 ? "继续刷题" : "开始刷题"}</button>
+                <button class="btn btn-outline btn-sm" onclick="app.startModule('${m.key}', true)">只刷未做</button>
+              </div>
+            </div>`;
+        }).join("");
+
+        return `
+          <section class="hero">
+            <div>
+              <h1>医用 X 射线诊断与介入放射学 · 考核刷题系统</h1>
+              <p>完整收录 2022 版 ${total} 题（含 224 道配图题与全部解析） · 严格按 120 分 / 45 分钟 / 90 分及格模拟考规组卷</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-white" onclick="app.startMockExam()">🎯 开始全真模拟考</button>
+              <button class="btn btn-ghost-white" onclick="app.openCustomPracticeModal()">🎲 随机专项练</button>
+              <button class="btn btn-ghost-white" onclick="app.go('study')">📖 背题与搜题</button>
+            </div>
+          </section>
+
+          <div class="grid-4" style="margin-bottom:16px;">
+            <div class="kpi"><div class="kpi-label">总刷题进度</div><div class="kpi-val">${done}<span class="muted"> / ${total}</span></div></div>
+            <div class="kpi"><div class="kpi-label">当前错题本</div><div class="kpi-val" style="color:var(--danger)">${mistakeCnt}</div></div>
+            <div class="kpi"><div class="kpi-label">模拟考最高分</div><div class="kpi-val" style="color:var(--primary)">${bestScore}<span class="muted">${examCnt ? " / 120" : ""}</span></div></div>
+            <div class="kpi"><div class="kpi-label">模拟考次数</div><div class="kpi-val">${examCnt}</div></div>
+          </div>
+
+          <div class="section-title">
+            <span>分模块顺序刷题</span>
+            <button class="btn btn-warn btn-sm" onclick="app.startDisputePractice()">⚠️ 异议与新规专题（${disputeCnt} 题）</button>
+          </div>
+          <div class="grid-2">${modCards}</div>
+        `;
+      },
+
+      renderStudy() {
+        const f = this.studyFilter;
+        const kw = (f.q || "").trim().toLowerCase();
+        const filtered = this.questions.filter(q => {
+          if (f.cat !== "all" && q.exam_subject_code !== f.cat) return false;
+          if (f.type === "single" && this.isMulti(q)) return false;
+          if (f.type === "multi" && !this.isMulti(q)) return false;
+          if (f.onlyImg && !q.has_image) return false;
+          if (f.onlyDispute && !(q.answer_dispute && q.answer_dispute.has_dispute)) return false;
+          if (kw) {
+            const hay = (q.id + " " + q.stem + " " + Object.values(q.options || {}).join(" ") + " " + (q.explanation || "")).toLowerCase();
+            if (!hay.includes(kw)) return false;
+          }
+          return true;
+        });
+
+        const shown = filtered.slice(0, 60);
+        const listHtml = shown.map(q => {
+          const disp = q.answer_dispute && q.answer_dispute.has_dispute;
+          const opts = Object.entries(q.options || {}).map(([k, v]) => {
+            const isAns = q.answer.includes(k);
+            const imgSrc = q.option_images && q.option_images[k];
+            const cleanText = (imgSrc && v.startsWith("[图示：")) ? "" : v;
+            return `<div style="margin:4px 0; ${isAns ? "color:var(--success);font-weight:700;" : ""}">
+              ${k}. ${this.esc(cleanText)}
+              ${imgSrc ? `<img class="opt-img" style="margin-top:4px;max-height:130px;" loading="lazy" src="${imgSrc}" onclick="app.openLightbox('${imgSrc}')">` : ""}
+            </div>`;
+          }).join("");
+
+          return `
+            <div class="card" style="margin-bottom:12px;">
+              <div class="flex-between" style="margin-bottom:8px;">
+                <div class="flex-gap">
+                  <span class="badge badge-neutral">${q.id}</span>
+                  <span class="badge badge-teal">${this.isMulti(q) ? "多选 4分" : "单选 2分"}</span>
+                  <span class="badge badge-blue">${this.esc(q.exam_subject_name)}</span>
+                  ${disp ? `<span class="badge badge-warn">⚠️ ${DISPUTE_LABELS[q.answer_dispute.dispute_type] || "有异议"}</span>` : ""}
+                </div>
+                <button class="btn btn-outline btn-sm" onclick="app.toggleFavorite('${q.id}')">${this.state.favorites[q.id] ? "★ 已收藏" : "☆ 收藏"}</button>
+              </div>
+              <div style="font-weight:600; margin-bottom:8px;">${this.esc(q.stem)}</div>
+              ${(q.images || []).map(src => `<img class="q-img" style="max-height:240px;margin-bottom:8px;" loading="lazy" src="${src}" onclick="app.openLightbox('${src}')">`).join("")}
+              <div style="margin-bottom:10px;">${opts}</div>
+              <div class="explain-box" style="margin-top:0;">
+                <div><strong style="color:var(--success);">官方答案：${q.answer.join("、")}</strong></div>
+                <div style="margin-top:4px;">${this.esc(q.explanation || (q.analysis && q.analysis.summary) || "")}</div>
+                ${disp ? `<div class="dispute-box"><div class="dispute-title">⚠️ ${DISPUTE_LABELS[q.answer_dispute.dispute_type] || "异议提示"}${q.answer_dispute.suggested_answer ? ` · 建议答案：${q.answer_dispute.suggested_answer.join("、")}` : ""}</div>${this.esc(q.answer_dispute.dispute_detail)}</div>` : ""}
+              </div>
+            </div>`;
+        }).join("");
+
+        return `
+          <div class="flex-between" style="margin-bottom:12px;">
+            <div class="section-title" style="margin:0;">📖 背题与搜题模式（匹配 ${filtered.length} 题）</div>
+            <button class="btn btn-outline btn-sm" onclick="app.go('home')">← 返回首页</button>
+          </div>
+          <div class="card" style="margin-bottom:14px;">
+            <div class="search-bar">
+              <input class="input" placeholder="输入题号、题干、选项或解析关键词搜索..." value="${this.esc(f.q)}"
+                oninput="app.studyFilter.q=this.value; app.render();" />
+              <select class="select" onchange="app.studyFilter.cat=this.value; app.render();">
+                <option value="all" ${f.cat==="all"?"selected":""}>全部科目</option>
+                <option value="law" ${f.cat==="law"?"selected":""}>法律法规</option>
+                <option value="base" ${f.cat==="base"?"selected":""}>防护基础（含图）</option>
+                <option value="practice" ${f.cat==="practice"?"selected":""}>专业实务</option>
+              </select>
+              <select class="select" onchange="app.studyFilter.type=this.value; app.render();">
+                <option value="all" ${f.type==="all"?"selected":""}>全部题型</option>
+                <option value="single" ${f.type==="single"?"selected":""}>单选题</option>
+                <option value="multi" ${f.type==="multi"?"selected":""}>多选题</option>
+              </select>
+            </div>
+            <div class="flex-gap">
+              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" ${f.onlyImg?"checked":""} onchange="app.studyFilter.onlyImg=this.checked; app.render();"> 仅看含图题</label>
+              <label style="display:flex;align-items:center;gap:6px;cursor:pointer;"><input type="checkbox" ${f.onlyDispute?"checked":""} onchange="app.studyFilter.onlyDispute=this.checked; app.render();"> 仅看异议/新规题（14题）</label>
+            </div>
+          </div>
+          ${listHtml || `<div class="card muted" style="text-align:center;">未找到匹配的题目</div>`}
+          ${filtered.length > 60 ? `<div class="muted" style="text-align:center;margin:12px 0;">当前仅展示前 60 题，请输入更精确的关键词或切换科目筛选。</div>` : ""}
+        `;
+      },
+
+      renderQuiz() {
+        const s = this.session;
+        if (!s) return "";
+
+        // If mock exam just finished and examRecord summary should be shown at top
+        if (s.mode === "exam" && s.finished && s.examRecord) {
+          return this.renderExamSummary(s.examRecord);
+        }
+
+        const q = this.currentQ();
+        const isMulti = this.isMulti(q);
+        const sel = s.answers[q.id] || [];
+        const sub = s.submitted[q.id] || null;
+        const showAnswer = (s.mode === "practice" && !!sub) || (s.mode === "exam" && s.finished);
+        const targetAns = this.getTargetAnswer(q);
+        const order = s.optionOrders[q.id] || Object.keys(q.options || {});
+        const displayLetters = ["A", "B", "C", "D", "E"];
+        const hasOptImages = q.option_images && Object.keys(q.option_images).length > 0;
+        const isFav = !!this.state.favorites[q.id];
+        const isFlag = !!s.flags[q.id];
+
+        const optsHtml = order.map((origKey, idx) => {
+          const dispKey = displayLetters[idx] || origKey;
+          const isSelected = sel.includes(origKey);
+          const isCorrectOpt = targetAns.includes(origKey);
+          let cls = "opt-item";
+          if (showAnswer) {
+            cls += " locked";
+            if (isSelected && isCorrectOpt) cls += " correct";
+            else if (isSelected && !isCorrectOpt) cls += " wrong";
+            else if (!isSelected && isCorrectOpt) cls += " missed";
+          } else if (isSelected) {
+            cls += " selected";
+          }
+
+          const rawText = (q.options && q.options[origKey]) || "";
+          const imgSrc = q.option_images && q.option_images[origKey];
+          // Hide "[图示：...]" spoiler text before answer is revealed when actual image is present
+          const showText = (imgSrc && rawText.startsWith("[图示：") && !showAnswer) ? "" : rawText;
+
+          return `
+            <div class="${cls}" onclick="app.toggleOption('${origKey}')">
+              <div class="opt-key">${dispKey}</div>
+              <div class="opt-body">
+                ${showText ? `<div>${this.esc(showText)}</div>` : ""}
+                ${imgSrc ? `<img class="opt-img" src="${imgSrc}" alt="选项${dispKey}配图" onclick="event.stopPropagation(); app.openLightbox('${imgSrc}')" />` : ""}
+              </div>
+            </div>`;
+        }).join("");
+
+        let explainHtml = "";
+        if (showAnswer) {
+          const dispAns = order
+            .map((origKey, i) => targetAns.includes(origKey) ? displayLetters[i] : null)
+            .filter(Boolean).join("、");
+          const officialRaw = q.answer.join("、");
+          const resBadge = sub
+            ? (sub.status === "correct"
+              ? `<span class="badge badge-success">✓ 回答正确 +${sub.score}分</span>`
+              : sub.status === "partial"
+                ? `<span class="badge badge-warn">◐ 少选得分 +${sub.score}/${sub.maxScore}分</span>`
+                : `<span class="badge badge-danger">✕ 回答错误 0分</span>`)
+            : "";
+
+          const disp = q.answer_dispute && q.answer_dispute.has_dispute;
+          const kp = q.analysis && q.analysis.knowledge_point;
+          const ref = q.analysis && q.analysis.reference_basis;
+
+          explainHtml = `
+            <div class="explain-box">
+              <div class="explain-head">
+                <span>正确答案：<strong style="color:var(--success)">${dispAns}</strong>${this.state.shuffleOptions ? ` <span class="muted">（原选项 ${officialRaw}）</span>` : ""}</span>
+                ${resBadge}
+              </div>
+              <div>${this.esc(q.explanation || (q.analysis && q.analysis.summary) || "暂无解析")}</div>
+              ${(kp || ref) ? `<div class="muted mt-2">${kp ? `核心考点：${this.esc(kp)}` : ""}${kp && ref ? " ｜ " : ""}${ref ? `参考依据：${this.esc(ref)}` : ""}</div>` : ""}
+              ${disp ? `
+                <div class="dispute-box">
+                  <div class="dispute-title">⚠️ ${DISPUTE_LABELS[q.answer_dispute.dispute_type] || "异议/新规提示"}${q.answer_dispute.suggested_answer ? ` · 建议答案：${q.answer_dispute.suggested_answer.join("、")}` : ""}</div>
+                  <div>${this.esc(q.answer_dispute.dispute_detail)}</div>
+                </div>` : ""}
+              <div class="note-box">
+                <div class="muted" style="margin-bottom:4px;">个人记忆口诀 / 笔记（自动保存）</div>
+                <textarea class="note-input" placeholder="记一句自己的口诀或易错点..." oninput="app.saveNote('${q.id}', this.value)">${this.esc(this.state.notes[q.id] || "")}</textarea>
+              </div>
+            </div>`;
+        }
+
+        const answeredCnt = s.questions.filter(item => (s.answers[item.id] || []).length > 0).length;
+
+        return `
+          <div class="quiz-header-bar">
+            <div class="flex-gap">
+              <button class="btn btn-outline btn-sm" onclick="app.go('home')">← 退出</button>
+              <strong>${this.esc(s.title)}</strong>
+              <span class="badge badge-neutral">${s.index + 1} / ${s.questions.length}</span>
+            </div>
+            <div class="flex-gap">
+              ${s.mode === "exam" && !s.finished ? `<span class="timer-pill ${s.remainSec <= 300 ? "urgent" : ""}" id="examTimer">⏱ ${this.formatTime(s.remainSec)}</span>` : ""}
+              ${s.mode === "exam" && !s.finished ? `<button class="btn btn-primary btn-sm" onclick="app.confirmFinishExam()">交卷评分（已答 ${answeredCnt}/${s.questions.length}）</button>` : ""}
+            </div>
+          </div>
+
+          <div class="quiz-layout">
+            <div class="card">
+              <div class="q-meta">
+                <span class="badge badge-teal">${isMulti ? "多选题 · 4分（少选每项1分）" : "单选题 · 2分"}</span>
+                <span class="badge badge-blue">${this.esc(q.exam_subject_name || q.category)}</span>
+                <span class="badge badge-neutral">${q.id}</span>
+                ${q.answer_dispute && q.answer_dispute.has_dispute && showAnswer ? `<span class="badge badge-warn">⚠️ 有新规/异议提示</span>` : ""}
+                <div style="margin-left:auto;" class="flex-gap">
+                  <button class="btn btn-outline btn-sm" onclick="app.toggleFlag()">${isFlag ? "🚩 已标存疑" : "🏳️ 存疑"}</button>
+                  <button class="btn btn-outline btn-sm" onclick="app.toggleFavorite('${q.id}')">${isFav ? "★ 已收藏" : "☆ 收藏"}</button>
+                </div>
+              </div>
+
+              <div class="q-stem">${this.esc(q.stem)}</div>
+
+              ${(q.images && q.images.length) ? `
+                <div class="stem-images">
+                  ${q.images.map(src => `<img class="q-img" src="${src}" alt="题目配图" onclick="app.openLightbox('${src}')" />`).join("")}
+                </div>` : ""}
+
+              <div class="options-list ${hasOptImages ? "grid-opts" : ""}">${optsHtml}</div>
+
+              ${(s.mode === "practice" && isMulti && !showAnswer) ? `
+                <div class="mt-3">
+                  <button class="btn btn-primary" onclick="app.submitCurrentPractice()" ${sel.length ? "" : "disabled"}>确认提交本题（已选 ${sel.length} 项）</button>
+                </div>` : ""}
+
+              ${explainHtml}
+
+              <div class="quiz-footer-bar">
+                <button class="btn btn-outline btn-sm" onclick="app.moveQuestion(-1)" ${s.index === 0 ? "disabled" : ""}>← 上一题</button>
+                <button class="btn btn-outline btn-sm" onclick="app.openSheetModal()">答题卡 (${s.index + 1}/${s.questions.length})</button>
+                ${s.index < s.questions.length - 1
+                  ? `<button class="btn btn-primary btn-sm" onclick="app.moveQuestion(1)">下一题 →</button>`
+                  : (s.mode === "exam" && !s.finished
+                    ? `<button class="btn btn-primary btn-sm" onclick="app.confirmFinishExam()">交卷评分</button>`
+                    : `<button class="btn btn-primary btn-sm" onclick="app.go('home')">完成返回</button>`)}
+              </div>
+            </div>
+
+            <aside class="card sheet-card">
+              <div class="flex-between">
+                <strong>答题卡</strong>
+                <span class="muted">已答 ${answeredCnt}/${s.questions.length}</span>
+              </div>
+              ${this.renderSheetGridHtml()}
+              <div class="muted mt-3" style="font-size:0.78em; line-height:1.5;">
+                PC快捷键：1-5/A-E 选答案 · Enter 提交/下一题 · ←/→ 切题 · F 收藏 · M 存疑
+              </div>
+            </aside>
+          </div>
+        `;
+      },
+
+      renderSheetGridHtml() {
+        const s = this.session;
+        return `<div class="sheet-grid">` + s.questions.map((q, i) => {
+          const sub = s.submitted[q.id];
+          const ans = s.answers[q.id] || [];
+          let cls = "sheet-num";
+          if (i === s.index) cls += " current";
+          if (sub) cls += " " + sub.status;
+          else if (ans.length) cls += " answered";
+          if (s.flags[q.id]) cls += " flagged";
+          return `<button class="${cls}" onclick="app.jumpTo(${i})">${i + 1}</button>`;
+        }).join("") + `</div>`;
+      },
+
+      renderExamSummary(rec) {
+        const subRows = Object.values(rec.subjectStats).map(st => {
+          const pct = st.max ? Math.round((st.score / st.max) * 100) : 0;
+          return `
+            <div style="margin-bottom:10px;">
+              <div class="flex-between" style="font-size:0.92em;margin-bottom:4px;">
+                <strong>${st.name}</strong>
+                <span>${st.score} / ${st.max} 分（全对 ${st.correct}/${st.total} 题 · ${pct}%）</span>
+              </div>
+              <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+            </div>`;
+        }).join("");
+
+        return `
+          <div class="card" style="max-width:720px; margin:0 auto;">
+            <div style="text-align:center; padding:12px 0 20px; border-bottom:1px solid var(--border);">
+              <div class="badge ${rec.passed ? "badge-success" : "badge-danger"}" style="font-size:0.95em; padding:5px 14px;">
+                ${rec.passed ? "🎉 考核合格（≥ 90 分）" : "未达合格线（< 90 分）"}
+              </div>
+              <div style="font-size:3em; font-weight:800; margin:8px 0 4px; color:${rec.passed ? "var(--success)" : "var(--danger)"};">
+                ${rec.totalScore} <span style="font-size:0.4em; color:var(--text-3);">/ ${rec.maxScore} 分</span>
+              </div>
+              <div class="muted">用时 ${this.formatTime(rec.durationSec)}${rec.timeout ? "（超时自动交卷）" : ""} · 错题已自动收录至错题本</div>
+            </div>
+            <div style="margin:18px 0;">
+              <div class="section-title">三大科目得分明细</div>
+              ${subRows}
+            </div>
+            <div class="flex-gap" style="justify-content:center;">
+              <button class="btn btn-primary" onclick="app.openExamReview('${rec.id}', true)">🔍 仅看本卷错题解析</button>
+              <button class="btn btn-outline" onclick="app.openExamReview('${rec.id}', false)">📋 查看全部 50 题解析</button>
+              <button class="btn btn-outline" onclick="app.startMockExam()">🔄 再考一套</button>
+              <button class="btn btn-outline" onclick="app.go('home')">返回首页</button>
+            </div>
+          </div>`;
+      },
+
+      renderMistakes() {
+        const mIds = Object.keys(this.state.mistakes);
+        const fIds = Object.keys(this.state.favorites);
+        const dQs = this.questions.filter(q => q.answer_dispute && q.answer_dispute.has_dispute);
+
+        let list = [];
+        if (this.mistakeTab === "mistakes") {
+          list = mIds.map(id => this.qById[id]).filter(Boolean);
+          if (this.mistakeCat !== "all") list = list.filter(q => q.exam_subject_code === this.mistakeCat);
+          list.sort((a, b) => (this.state.mistakes[b.id].wrongCount || 0) - (this.state.mistakes[a.id].wrongCount || 0));
+        } else if (this.mistakeTab === "favorites") {
+          list = fIds.map(id => this.qById[id]).filter(Boolean);
+        } else {
+          list = dQs;
+        }
+
+        const rows = list.map(q => `
+          <div class="card" style="margin-bottom:10px; padding:14px;">
+            <div class="flex-between" style="margin-bottom:6px;">
+              <div class="flex-gap">
+                <span class="badge badge-neutral">${q.id}</span>
+                <span class="badge badge-blue">${this.esc(q.exam_subject_name)}</span>
+                ${this.mistakeTab === "mistakes" ? `<span class="badge badge-danger">错 ${this.state.mistakes[q.id].wrongCount} 次</span>` : ""}
+                ${q.answer_dispute && q.answer_dispute.has_dispute ? `<span class="badge badge-warn">⚠️ ${DISPUTE_LABELS[q.answer_dispute.dispute_type]}</span>` : ""}
+              </div>
+              <div class="flex-gap">
+                ${this.mistakeTab === "mistakes" ? `<button class="btn btn-outline btn-sm" onclick="app.removeMistake('${q.id}')">移出</button>` : ""}
+                ${this.mistakeTab === "favorites" ? `<button class="btn btn-outline btn-sm" onclick="app.toggleFavorite('${q.id}')">取消收藏</button>` : ""}
+              </div>
+            </div>
+            <div style="font-weight:600; margin-bottom:6px;">${this.esc(q.stem)}</div>
+            <div class="muted">官方答案：<strong>${q.answer.join("、")}</strong> · ${this.esc((q.explanation || "").slice(0, 120))}${(q.explanation || "").length > 120 ? "..." : ""}</div>
+          </div>`).join("");
+
+        return `
+          <div class="flex-between" style="margin-bottom:14px;">
+            <div class="flex-gap">
+              <button class="btn ${this.mistakeTab==="mistakes"?"btn-primary":"btn-outline"} btn-sm" onclick="app.mistakeTab='mistakes'; app.render();">错题本 (${mIds.length})</button>
+              <button class="btn ${this.mistakeTab==="favorites"?"btn-primary":"btn-outline"} btn-sm" onclick="app.mistakeTab='favorites'; app.render();">收藏夹 (${fIds.length})</button>
+              <button class="btn ${this.mistakeTab==="disputes"?"btn-primary":"btn-outline"} btn-sm" onclick="app.mistakeTab='disputes'; app.render();">异议/新规题 (${dQs.length})</button>
+            </div>
+            <div class="flex-gap">
+              ${this.mistakeTab === "mistakes" ? `
+                <select class="select" style="padding:6px 10px;" onchange="app.mistakeCat=this.value; app.render();">
+                  <option value="all" ${this.mistakeCat==="all"?"selected":""}>全部科目</option>
+                  <option value="law" ${this.mistakeCat==="law"?"selected":""}>法律法规</option>
+                  <option value="base" ${this.mistakeCat==="base"?"selected":""}>防护基础</option>
+                  <option value="practice" ${this.mistakeCat==="practice"?"selected":""}>专业实务</option>
+                </select>
+                <button class="btn btn-primary btn-sm" onclick="app.startMistakesPractice('${this.mistakeCat}')">🎯 重刷这些错题</button>` : ""}
+              ${this.mistakeTab === "favorites" ? `<button class="btn btn-primary btn-sm" onclick="app.startFavoritesPractice()">🎯 重刷收藏题</button>` : ""}
+              ${this.mistakeTab === "disputes" ? `<button class="btn btn-primary btn-sm" onclick="app.startDisputePractice()">🎯 专练这 14 题</button>` : ""}
+            </div>
+          </div>
+          ${rows || `<div class="card muted" style="text-align:center; padding:36px;">暂无记录</div>`}
+        `;
+      },
+
+      renderHistory() {
+        const hist = this.state.examHistory || [];
+        const totalDone = Object.keys(this.state.progress).length;
+        const totalCorrect = Object.values(this.state.progress).filter(p => p.lastCorrect).length;
+        const acc = totalDone ? Math.round((totalCorrect / totalDone) * 100) : 0;
+        const passCnt = hist.filter(e => e.passed).length;
+        const avg = hist.length ? Math.round(hist.reduce((a, b) => a + b.totalScore, 0) / hist.length) : "—";
+
+        // Inline SVG Trend Chart (last 15 exams)
+        let chartHtml = `<div class="muted" style="text-align:center;padding:24px;">完成至少 1 次模拟考后，这里会显示你的分数走势曲线（含 90 分合格线）。</div>`;
+        if (hist.length) {
+          const pts = [...hist].slice(0, 15).reverse();
+          const W = 680, H = 190, padL = 38, padR = 18, padT = 16, padB = 26;
+          const cw = W - padL - padR, ch = H - padT - padB;
+          const yOf = sc => padT + ch * (1 - sc / 120);
+          const xOf = i => pts.length === 1 ? padL + cw / 2 : padL + (cw * i) / (pts.length - 1);
+          const passY = yOf(90);
+          const poly = pts.map((e, i) => `${xOf(i).toFixed(1)},${yOf(e.totalScore).toFixed(1)}`).join(" ");
+          const dots = pts.map((e, i) => `
+            <circle cx="${xOf(i).toFixed(1)}" cy="${yOf(e.totalScore).toFixed(1)}" r="5" fill="${e.passed ? "#059669" : "#dc2626"}" stroke="#fff" stroke-width="2" />
+            <text x="${xOf(i).toFixed(1)}" y="${(yOf(e.totalScore) - 9).toFixed(1)}" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">${e.totalScore}</text>
+            <text x="${xOf(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10" fill="var(--text-3)">#${i + 1}</text>
+          `).join("");
+
+          chartHtml = `
+            <svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; max-height:220px; display:block;">
+              <line x1="${padL}" y1="${passY.toFixed(1)}" x2="${W - padR}" y2="${passY.toFixed(1)}" stroke="#d97706" stroke-dasharray="5,4" stroke-width="1.5" />
+              <text x="${padL - 4}" y="${(passY + 4).toFixed(1)}" text-anchor="end" font-size="10" fill="#d97706" font-weight="700">90</text>
+              <text x="${padL - 4}" y="${padT + 4}" text-anchor="end" font-size="10" fill="var(--text-3)">120</text>
+              <text x="${padL - 4}" y="${padT + ch + 4}" text-anchor="end" font-size="10" fill="var(--text-3)">0</text>
+              ${pts.length > 1 ? `<polyline fill="none" stroke="var(--primary)" stroke-width="2.5" points="${poly}" />` : ""}
+              ${dots}
+            </svg>`;
+        }
+
+        const tableRows = hist.map(e => `
+          <tr>
+            <td>${this.formatDate(e.date)}</td>
+            <td><strong style="color:${e.passed ? "var(--success)" : "var(--danger)"};">${e.totalScore}</strong> / ${e.maxScore}</td>
+            <td><span class="badge ${e.passed ? "badge-success" : "badge-danger"}">${e.passed ? "合格" : "未合格"}</span></td>
+            <td>${this.formatTime(e.durationSec)}</td>
+            <td class="muted">法 ${e.subjectStats.law.score}/${e.subjectStats.law.max} · 基 ${e.subjectStats.base.score}/${e.subjectStats.base.max} · 实 ${e.subjectStats.practice.score}/${e.subjectStats.practice.max}</td>
+            <td>
+              <button class="btn btn-outline btn-sm" onclick="app.openExamReview('${e.id}', true)">错题</button>
+              <button class="btn btn-outline btn-sm" onclick="app.openExamReview('${e.id}', false)">全卷</button>
+            </td>
+          </tr>`).join("");
+
+        return `
+          <div class="grid-4" style="margin-bottom:16px;">
+            <div class="kpi"><div class="kpi-label">累计已刷题数</div><div class="kpi-val">${totalDone}</div></div>
+            <div class="kpi"><div class="kpi-label">最近正确率</div><div class="kpi-val" style="color:var(--primary)">${acc}%</div></div>
+            <div class="kpi"><div class="kpi-label">模拟考平均分</div><div class="kpi-val">${avg}</div></div>
+            <div class="kpi"><div class="kpi-label">模拟考合格次数</div><div class="kpi-val" style="color:var(--success)">${passCnt} / ${hist.length}</div></div>
+          </div>
+          <div class="card" style="margin-bottom:16px;">
+            <div class="section-title"><span>模拟考成绩走势（虚线为 90 分合格线）</span><button class="btn btn-primary btn-sm" onclick="app.startMockExam()">开始新模拟考</button></div>
+            ${chartHtml}
+          </div>
+          <div class="card">
+            <div class="section-title">历史模拟考记录</div>
+            ${hist.length ? `
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>时间</th><th>得分</th><th>结果</th><th>用时</th><th>分科得分</th><th>复盘</th></tr></thead>
+                  <tbody>${tableRows}</tbody>
+                </table>
+              </div>` : `<div class="muted" style="text-align:center; padding:24px;">还没有模拟考记录</div>`}
+          </div>
+        `;
+      },
+
+      renderSettings() {
+        const s = this.state;
+        return `
+          <div class="grid-2">
+            <div class="card">
+              <div class="section-title">刷题与显示设置</div>
+              <div class="switch-row">
+                <div><strong>浅色 / 深色主题</strong><div class="muted">夜间护眼模式</div></div>
+                <button class="btn btn-outline btn-sm" onclick="app.toggleTheme()">当前：${s.theme === "dark" ? "深色" : "浅色"}</button>
+              </div>
+              <div class="switch-row">
+                <div><strong>字体大小</strong><div class="muted">适配手机与桌面阅读</div></div>
+                <select class="select" onchange="app.state.fontScale=parseFloat(this.value); app.saveState(); app.applyAppearance();">
+                  <option value="0.92" ${s.fontScale===0.92?"selected":""}>小</option>
+                  <option value="1" ${s.fontScale===1?"selected":""}>标准</option>
+                  <option value="1.12" ${s.fontScale===1.12?"selected":""}>大</option>
+                  <option value="1.25" ${s.fontScale===1.25?"selected":""}>超大</option>
+                </select>
+              </div>
+              <div class="switch-row">
+                <div><strong>选项乱序</strong><div class="muted">防止只记 ABCD 字母位置</div></div>
+                <input type="checkbox" ${s.shuffleOptions?"checked":""} onchange="app.state.shuffleOptions=this.checked; app.saveState();">
+              </div>
+              <div class="switch-row">
+                <div><strong>练习答对自动切下一题</strong><div class="muted">单选/多选全对后自动前进</div></div>
+                <input type="checkbox" ${s.autoNext?"checked":""} onchange="app.state.autoNext=this.checked; app.saveState();">
+              </div>
+              <div class="switch-row">
+                <div><strong>错题连对自动移出</strong><div class="muted">设为 0 表示仅手动移出</div></div>
+                <select class="select" onchange="app.state.autoRemoveStreak=parseInt(this.value,10); app.saveState();">
+                  <option value="0" ${s.autoRemoveStreak===0?"selected":""}>不自动移出</option>
+                  <option value="1" ${s.autoRemoveStreak===1?"selected":""}>答对 1 次移出</option>
+                  <option value="2" ${s.autoRemoveStreak===2?"selected":""}>连对 2 次移出</option>
+                  <option value="3" ${s.autoRemoveStreak===3?"selected":""}>连对 3 次移出</option>
+                </select>
+              </div>
+              <div class="switch-row">
+                <div><strong>异议题判分口径</strong><div class="muted">默认严格按官方原答案判分（贴合机考）</div></div>
+                <select class="select" onchange="app.state.useSuggestedAnswer=(this.value==='suggested'); app.saveState(); app.toast('判分口径已更新');">
+                  <option value="official" ${!s.useSuggestedAnswer?"selected":""}>按官方原答案（默认）</option>
+                  <option value="suggested" ${s.useSuggestedAnswer?"selected":""}>按建议修正答案（3道错题）</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="section-title">双端数据同步与备份</div>
+              <p class="muted">所有刷题进度、历史成绩、错题本、收藏与个人笔记自动保存在本机浏览器中。在电脑与手机之间同步进度时，导出 JSON 发送到另一端导入即可。</p>
+              <div style="display:flex; flex-direction:column; gap:10px; margin-top:14px;">
+                <button class="btn btn-primary" onclick="app.exportProgress()">⬇ 导出学习记录备份（JSON）</button>
+                <label class="btn btn-outline" style="cursor:pointer;">
+                  ⬆ 导入恢复学习记录（JSON）
+                  <input type="file" accept=".json" style="display:none" onchange="app.importProgress(this.files[0]); this.value='';">
+                </label>
+                <label class="btn btn-outline" style="cursor:pointer;">
+                  📂 手动载入新版题库 JSON
+                  <input type="file" accept=".json" style="display:none" onchange="app.importCustomBank(this.files[0]); this.value='';">
+                </label>
+                <button class="btn btn-danger" style="margin-top:8px;" onclick="app.clearAllData()">🗑 清空本机全部学习记录</button>
+              </div>
+              <div class="muted mt-3" style="font-size:0.8em;">
+                当前题库版本：${this.esc((this.bank && this.bank.schema_version) || "2.0.0")} · 共 ${this.questions.length} 题 · 审计基准：${this.esc((this.bank && this.bank.metadata && this.bank.metadata.dispute_audit_baseline) || "2026-12")}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    };
+
+    window.app = app;
+    window.addEventListener("DOMContentLoaded", () => app.init());
+  })();
+  </script>
+</body>
+</html>
