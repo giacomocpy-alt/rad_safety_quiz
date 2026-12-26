@@ -1,8 +1,9 @@
 # 辐射安全考核刷题器（医用 X 射线诊断与介入放射学 · 2022 版）
+A zero-backend, mobile-friendly static HTML quiz web app for China's National Radiation Safety Assessment (Medical X-ray Diagnosis & Interventional Radiology, 2022 Edition, 634 questions with images & explanations).
 
 面向 **核技术利用辐射安全与防护考核（医用 X 射线诊断与介入放射学）** 备考人员的免费在线刷题工具。免注册、免安装、无广告，手机与电脑打开即用。
 
-> **在线刷题网址（点击直接打开）：** https://radi-safety2022.edgeone.dev/
+> **在线刷题网址（点击直接打开）：** https://rad-safety-quiz2022.giacomo-cpy.workers.dev/
 >
 > 💡 **手机端小贴士**：在手机浏览器中打开上述网址后，点击浏览器菜单里的 **「添加到主屏幕」** ，即可像 App 一样全屏刷题。
 
