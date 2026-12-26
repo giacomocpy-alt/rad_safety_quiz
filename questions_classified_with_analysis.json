@@ -243,19 +243,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/MAIN-BASE-002_opt_A.jpg",
-        "B": "images/MAIN-BASE-002_opt_B.jpg",
-        "C": "images/MAIN-BASE-002_opt_C.jpg",
-        "D": "images/MAIN-BASE-002_opt_D.jpg"
+        "A": "images/MAIN-BASE-002_opt_A.webp",
+        "B": "images/MAIN-BASE-002_opt_B.webp",
+        "C": "images/MAIN-BASE-002_opt_C.webp",
+        "D": "images/MAIN-BASE-002_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/MAIN-BASE-002_opt_A.jpg",
-          "images/MAIN-BASE-002_opt_B.jpg",
-          "images/MAIN-BASE-002_opt_C.jpg",
-          "images/MAIN-BASE-002_opt_D.jpg"
+          "images/MAIN-BASE-002_opt_A.webp",
+          "images/MAIN-BASE-002_opt_B.webp",
+          "images/MAIN-BASE-002_opt_C.webp",
+          "images/MAIN-BASE-002_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19303,14 +19303,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-001_stem.jpg"
+        "images/MAIN-PRAC-001_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-001_stem.jpg"
+          "images/MAIN-PRAC-001_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19363,14 +19363,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-002_stem.jpg"
+        "images/MAIN-PRAC-002_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-002_stem.jpg"
+          "images/MAIN-PRAC-002_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19422,14 +19422,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-003_stem.jpg"
+        "images/MAIN-PRAC-003_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-003_stem.jpg"
+          "images/MAIN-PRAC-003_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19482,14 +19482,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-004_stem.jpg"
+        "images/MAIN-PRAC-004_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-004_stem.jpg"
+          "images/MAIN-PRAC-004_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19541,14 +19541,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-005_stem.jpg"
+        "images/MAIN-PRAC-005_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-005_stem.jpg"
+          "images/MAIN-PRAC-005_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19602,19 +19602,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/MAIN-PRAC-006_opt_A.jpg",
-        "B": "images/MAIN-PRAC-006_opt_B.jpg",
-        "C": "images/MAIN-PRAC-006_opt_C.jpg",
-        "D": "images/MAIN-PRAC-006_opt_D.jpg"
+        "A": "images/MAIN-PRAC-006_opt_A.webp",
+        "B": "images/MAIN-PRAC-006_opt_B.webp",
+        "C": "images/MAIN-PRAC-006_opt_C.webp",
+        "D": "images/MAIN-PRAC-006_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/MAIN-PRAC-006_opt_A.jpg",
-          "images/MAIN-PRAC-006_opt_B.jpg",
-          "images/MAIN-PRAC-006_opt_C.jpg",
-          "images/MAIN-PRAC-006_opt_D.jpg"
+          "images/MAIN-PRAC-006_opt_A.webp",
+          "images/MAIN-PRAC-006_opt_B.webp",
+          "images/MAIN-PRAC-006_opt_C.webp",
+          "images/MAIN-PRAC-006_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -19666,14 +19666,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-007_stem.jpg"
+        "images/MAIN-PRAC-007_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-007_stem.jpg"
+          "images/MAIN-PRAC-007_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -21321,14 +21321,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-037_stem.jpg"
+        "images/MAIN-PRAC-037_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-037_stem.jpg"
+          "images/MAIN-PRAC-037_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -21380,14 +21380,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-038_stem.jpg"
+        "images/MAIN-PRAC-038_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-038_stem.jpg"
+          "images/MAIN-PRAC-038_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -22984,14 +22984,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-067_stem.jpg"
+        "images/MAIN-PRAC-067_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-067_stem.jpg"
+          "images/MAIN-PRAC-067_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -23048,19 +23048,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/MAIN-PRAC-068_opt_A.jpg",
-        "B": "images/MAIN-PRAC-068_opt_B.jpg",
-        "C": "images/MAIN-PRAC-068_opt_C.jpg",
-        "D": "images/MAIN-PRAC-068_opt_D.jpg"
+        "A": "images/MAIN-PRAC-068_opt_A.webp",
+        "B": "images/MAIN-PRAC-068_opt_B.webp",
+        "C": "images/MAIN-PRAC-068_opt_C.webp",
+        "D": "images/MAIN-PRAC-068_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/MAIN-PRAC-068_opt_A.jpg",
-          "images/MAIN-PRAC-068_opt_B.jpg",
-          "images/MAIN-PRAC-068_opt_C.jpg",
-          "images/MAIN-PRAC-068_opt_D.jpg"
+          "images/MAIN-PRAC-068_opt_A.webp",
+          "images/MAIN-PRAC-068_opt_B.webp",
+          "images/MAIN-PRAC-068_opt_C.webp",
+          "images/MAIN-PRAC-068_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-MAIN-PRAC-068-069",
@@ -23117,19 +23117,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/MAIN-PRAC-069_opt_A.jpg",
-        "B": "images/MAIN-PRAC-069_opt_B.jpg",
-        "C": "images/MAIN-PRAC-069_opt_C.jpg",
-        "D": "images/MAIN-PRAC-069_opt_D.jpg"
+        "A": "images/MAIN-PRAC-069_opt_A.webp",
+        "B": "images/MAIN-PRAC-069_opt_B.webp",
+        "C": "images/MAIN-PRAC-069_opt_C.webp",
+        "D": "images/MAIN-PRAC-069_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/MAIN-PRAC-069_opt_A.jpg",
-          "images/MAIN-PRAC-069_opt_B.jpg",
-          "images/MAIN-PRAC-069_opt_C.jpg",
-          "images/MAIN-PRAC-069_opt_D.jpg"
+          "images/MAIN-PRAC-069_opt_A.webp",
+          "images/MAIN-PRAC-069_opt_B.webp",
+          "images/MAIN-PRAC-069_opt_C.webp",
+          "images/MAIN-PRAC-069_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-MAIN-PRAC-068-069",
@@ -23184,14 +23184,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-070_stem.jpg"
+        "images/MAIN-PRAC-070_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-070_stem.jpg"
+          "images/MAIN-PRAC-070_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -23249,14 +23249,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-071_stem.jpg"
+        "images/MAIN-PRAC-071_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-071_stem.jpg"
+          "images/MAIN-PRAC-071_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -23318,19 +23318,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/MAIN-PRAC-072_opt_A.jpg",
-        "B": "images/MAIN-PRAC-072_opt_B.jpg",
-        "C": "images/MAIN-PRAC-072_opt_C.jpg",
-        "D": "images/MAIN-PRAC-072_opt_D.jpg"
+        "A": "images/MAIN-PRAC-072_opt_A.webp",
+        "B": "images/MAIN-PRAC-072_opt_B.webp",
+        "C": "images/MAIN-PRAC-072_opt_C.webp",
+        "D": "images/MAIN-PRAC-072_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/MAIN-PRAC-072_opt_A.jpg",
-          "images/MAIN-PRAC-072_opt_B.jpg",
-          "images/MAIN-PRAC-072_opt_C.jpg",
-          "images/MAIN-PRAC-072_opt_D.jpg"
+          "images/MAIN-PRAC-072_opt_A.webp",
+          "images/MAIN-PRAC-072_opt_B.webp",
+          "images/MAIN-PRAC-072_opt_C.webp",
+          "images/MAIN-PRAC-072_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -23385,19 +23385,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/MAIN-PRAC-073_opt_A.jpg",
-        "B": "images/MAIN-PRAC-073_opt_B.jpg",
-        "C": "images/MAIN-PRAC-073_opt_C.jpg",
-        "D": "images/MAIN-PRAC-073_opt_D.jpg"
+        "A": "images/MAIN-PRAC-073_opt_A.webp",
+        "B": "images/MAIN-PRAC-073_opt_B.webp",
+        "C": "images/MAIN-PRAC-073_opt_C.webp",
+        "D": "images/MAIN-PRAC-073_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/MAIN-PRAC-073_opt_A.jpg",
-          "images/MAIN-PRAC-073_opt_B.jpg",
-          "images/MAIN-PRAC-073_opt_C.jpg",
-          "images/MAIN-PRAC-073_opt_D.jpg"
+          "images/MAIN-PRAC-073_opt_A.webp",
+          "images/MAIN-PRAC-073_opt_B.webp",
+          "images/MAIN-PRAC-073_opt_C.webp",
+          "images/MAIN-PRAC-073_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -23451,14 +23451,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-074_stem.jpg"
+        "images/MAIN-PRAC-074_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-074_stem.jpg"
+          "images/MAIN-PRAC-074_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -23512,14 +23512,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-075_stem.jpg"
+        "images/MAIN-PRAC-075_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-075_stem.jpg"
+          "images/MAIN-PRAC-075_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-MAIN-PRAC-075-076",
@@ -23574,14 +23574,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/MAIN-PRAC-076_stem.jpg"
+        "images/MAIN-PRAC-076_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/MAIN-PRAC-076_stem.jpg"
+          "images/MAIN-PRAC-076_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-MAIN-PRAC-075-076",
@@ -24527,14 +24527,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-001_stem.jpg"
+        "images/IMG-BASE-001_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-001_stem.jpg"
+          "images/IMG-BASE-001_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -24587,14 +24587,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-002_stem.jpg"
+        "images/IMG-BASE-002_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-002_stem.jpg"
+          "images/IMG-BASE-002_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-002-054-056",
@@ -24646,14 +24646,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-003_stem.jpg"
+        "images/IMG-BASE-003_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-003_stem.jpg"
+          "images/IMG-BASE-003_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -24706,14 +24706,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-004_stem.jpg"
+        "images/IMG-BASE-004_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-004_stem.jpg"
+          "images/IMG-BASE-004_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -24765,14 +24765,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-005_stem.jpg"
+        "images/IMG-BASE-005_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-005_stem.jpg"
+          "images/IMG-BASE-005_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -24825,14 +24825,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-006_stem.jpg"
+        "images/IMG-BASE-006_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-006_stem.jpg"
+          "images/IMG-BASE-006_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -24884,14 +24884,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-007_stem.jpg"
+        "images/IMG-BASE-007_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-007_stem.jpg"
+          "images/IMG-BASE-007_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -24944,14 +24944,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-008_stem.jpg"
+        "images/IMG-BASE-008_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-008_stem.jpg"
+          "images/IMG-BASE-008_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25003,14 +25003,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-009_stem.jpg"
+        "images/IMG-BASE-009_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-009_stem.jpg"
+          "images/IMG-BASE-009_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25062,14 +25062,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-010_stem.jpg"
+        "images/IMG-BASE-010_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-010_stem.jpg"
+          "images/IMG-BASE-010_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25121,14 +25121,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-011_stem.jpg"
+        "images/IMG-BASE-011_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-011_stem.jpg"
+          "images/IMG-BASE-011_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25181,14 +25181,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-012_stem.jpg"
+        "images/IMG-BASE-012_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-012_stem.jpg"
+          "images/IMG-BASE-012_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25240,14 +25240,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-013_stem.jpg"
+        "images/IMG-BASE-013_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-013_stem.jpg"
+          "images/IMG-BASE-013_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25300,14 +25300,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-014_stem.jpg"
+        "images/IMG-BASE-014_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-014_stem.jpg"
+          "images/IMG-BASE-014_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25359,14 +25359,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-015_stem.jpg"
+        "images/IMG-BASE-015_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-015_stem.jpg"
+          "images/IMG-BASE-015_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25419,14 +25419,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-016_stem.jpg"
+        "images/IMG-BASE-016_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-016_stem.jpg"
+          "images/IMG-BASE-016_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25478,14 +25478,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-017_stem.jpg"
+        "images/IMG-BASE-017_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-017_stem.jpg"
+          "images/IMG-BASE-017_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25538,14 +25538,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-018_stem.jpg"
+        "images/IMG-BASE-018_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-018_stem.jpg"
+          "images/IMG-BASE-018_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25597,14 +25597,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-019_stem.jpg"
+        "images/IMG-BASE-019_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-019_stem.jpg"
+          "images/IMG-BASE-019_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25657,14 +25657,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-020_stem.jpg"
+        "images/IMG-BASE-020_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-020_stem.jpg"
+          "images/IMG-BASE-020_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-020-058-059",
@@ -25716,14 +25716,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-021_stem.jpg"
+        "images/IMG-BASE-021_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-021_stem.jpg"
+          "images/IMG-BASE-021_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25776,14 +25776,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-022_stem.jpg"
+        "images/IMG-BASE-022_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-022_stem.jpg"
+          "images/IMG-BASE-022_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25835,14 +25835,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-023_stem.jpg"
+        "images/IMG-BASE-023_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-023_stem.jpg"
+          "images/IMG-BASE-023_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25895,14 +25895,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-024_stem.jpg"
+        "images/IMG-BASE-024_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-024_stem.jpg"
+          "images/IMG-BASE-024_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -25954,14 +25954,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-025_stem.jpg"
+        "images/IMG-BASE-025_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-025_stem.jpg"
+          "images/IMG-BASE-025_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26013,14 +26013,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-026_stem.jpg"
+        "images/IMG-BASE-026_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-026_stem.jpg"
+          "images/IMG-BASE-026_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26075,19 +26075,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-027_opt_A.jpg",
-        "B": "images/IMG-BASE-027_opt_B.jpg",
-        "C": "images/IMG-BASE-027_opt_C.jpg",
-        "D": "images/IMG-BASE-027_opt_D.jpg"
+        "A": "images/IMG-BASE-027_opt_A.webp",
+        "B": "images/IMG-BASE-027_opt_B.webp",
+        "C": "images/IMG-BASE-027_opt_C.webp",
+        "D": "images/IMG-BASE-027_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-027_opt_A.jpg",
-          "images/IMG-BASE-027_opt_B.jpg",
-          "images/IMG-BASE-027_opt_C.jpg",
-          "images/IMG-BASE-027_opt_D.jpg"
+          "images/IMG-BASE-027_opt_A.webp",
+          "images/IMG-BASE-027_opt_B.webp",
+          "images/IMG-BASE-027_opt_C.webp",
+          "images/IMG-BASE-027_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26140,14 +26140,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-028_stem.jpg"
+        "images/IMG-BASE-028_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-028_stem.jpg"
+          "images/IMG-BASE-028_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26199,14 +26199,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-029_stem.jpg"
+        "images/IMG-BASE-029_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-029_stem.jpg"
+          "images/IMG-BASE-029_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26258,14 +26258,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-030_stem.jpg"
+        "images/IMG-BASE-030_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-030_stem.jpg"
+          "images/IMG-BASE-030_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26318,14 +26318,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-031_stem.jpg"
+        "images/IMG-BASE-031_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-031_stem.jpg"
+          "images/IMG-BASE-031_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26377,14 +26377,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-032_stem.jpg"
+        "images/IMG-BASE-032_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-032_stem.jpg"
+          "images/IMG-BASE-032_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26436,14 +26436,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-033_stem.jpg"
+        "images/IMG-BASE-033_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-033_stem.jpg"
+          "images/IMG-BASE-033_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26495,14 +26495,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-034_stem.jpg"
+        "images/IMG-BASE-034_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-034_stem.jpg"
+          "images/IMG-BASE-034_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26555,14 +26555,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-035_stem.jpg"
+        "images/IMG-BASE-035_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-035_stem.jpg"
+          "images/IMG-BASE-035_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26614,14 +26614,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-036_stem.jpg"
+        "images/IMG-BASE-036_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-036_stem.jpg"
+          "images/IMG-BASE-036_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26673,14 +26673,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-037_stem.jpg"
+        "images/IMG-BASE-037_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-037_stem.jpg"
+          "images/IMG-BASE-037_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-037-145",
@@ -26732,14 +26732,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-038_stem.jpg"
+        "images/IMG-BASE-038_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-038_stem.jpg"
+          "images/IMG-BASE-038_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26792,14 +26792,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-039_stem.jpg"
+        "images/IMG-BASE-039_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-039_stem.jpg"
+          "images/IMG-BASE-039_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26851,14 +26851,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-040_stem.jpg"
+        "images/IMG-BASE-040_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-040_stem.jpg"
+          "images/IMG-BASE-040_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26912,19 +26912,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-041_opt_A.jpg",
-        "B": "images/IMG-BASE-041_opt_B.jpg",
-        "C": "images/IMG-BASE-041_opt_C.jpg",
-        "D": "images/IMG-BASE-041_opt_D.jpg"
+        "A": "images/IMG-BASE-041_opt_A.webp",
+        "B": "images/IMG-BASE-041_opt_B.webp",
+        "C": "images/IMG-BASE-041_opt_C.webp",
+        "D": "images/IMG-BASE-041_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-041_opt_A.jpg",
-          "images/IMG-BASE-041_opt_B.jpg",
-          "images/IMG-BASE-041_opt_C.jpg",
-          "images/IMG-BASE-041_opt_D.jpg"
+          "images/IMG-BASE-041_opt_A.webp",
+          "images/IMG-BASE-041_opt_B.webp",
+          "images/IMG-BASE-041_opt_C.webp",
+          "images/IMG-BASE-041_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -26976,14 +26976,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-042_stem.jpg"
+        "images/IMG-BASE-042_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-042_stem.jpg"
+          "images/IMG-BASE-042_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27035,14 +27035,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-043_stem.jpg"
+        "images/IMG-BASE-043_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-043_stem.jpg"
+          "images/IMG-BASE-043_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27095,14 +27095,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-044_stem.jpg"
+        "images/IMG-BASE-044_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-044_stem.jpg"
+          "images/IMG-BASE-044_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27154,14 +27154,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-045_stem.jpg"
+        "images/IMG-BASE-045_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-045_stem.jpg"
+          "images/IMG-BASE-045_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27214,14 +27214,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-046_stem.jpg"
+        "images/IMG-BASE-046_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-046_stem.jpg"
+          "images/IMG-BASE-046_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27275,19 +27275,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-047_opt_A.jpg",
-        "B": "images/IMG-BASE-047_opt_B.jpg",
-        "C": "images/IMG-BASE-047_opt_C.jpg",
-        "D": "images/IMG-BASE-047_opt_D.jpg"
+        "A": "images/IMG-BASE-047_opt_A.webp",
+        "B": "images/IMG-BASE-047_opt_B.webp",
+        "C": "images/IMG-BASE-047_opt_C.webp",
+        "D": "images/IMG-BASE-047_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-047_opt_A.jpg",
-          "images/IMG-BASE-047_opt_B.jpg",
-          "images/IMG-BASE-047_opt_C.jpg",
-          "images/IMG-BASE-047_opt_D.jpg"
+          "images/IMG-BASE-047_opt_A.webp",
+          "images/IMG-BASE-047_opt_B.webp",
+          "images/IMG-BASE-047_opt_C.webp",
+          "images/IMG-BASE-047_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-047-048-150",
@@ -27341,19 +27341,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-048_opt_A.jpg",
-        "B": "images/IMG-BASE-048_opt_B.jpg",
-        "C": "images/IMG-BASE-048_opt_C.jpg",
-        "D": "images/IMG-BASE-048_opt_D.jpg"
+        "A": "images/IMG-BASE-048_opt_A.webp",
+        "B": "images/IMG-BASE-048_opt_B.webp",
+        "C": "images/IMG-BASE-048_opt_C.webp",
+        "D": "images/IMG-BASE-048_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-048_opt_A.jpg",
-          "images/IMG-BASE-048_opt_B.jpg",
-          "images/IMG-BASE-048_opt_C.jpg",
-          "images/IMG-BASE-048_opt_D.jpg"
+          "images/IMG-BASE-048_opt_A.webp",
+          "images/IMG-BASE-048_opt_B.webp",
+          "images/IMG-BASE-048_opt_C.webp",
+          "images/IMG-BASE-048_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-047-048-150",
@@ -27407,19 +27407,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-049_opt_A.jpg",
-        "B": "images/IMG-BASE-049_opt_B.jpg",
-        "C": "images/IMG-BASE-049_opt_C.jpg",
-        "D": "images/IMG-BASE-049_opt_D.jpg"
+        "A": "images/IMG-BASE-049_opt_A.webp",
+        "B": "images/IMG-BASE-049_opt_B.webp",
+        "C": "images/IMG-BASE-049_opt_C.webp",
+        "D": "images/IMG-BASE-049_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-049_opt_A.jpg",
-          "images/IMG-BASE-049_opt_B.jpg",
-          "images/IMG-BASE-049_opt_C.jpg",
-          "images/IMG-BASE-049_opt_D.jpg"
+          "images/IMG-BASE-049_opt_A.webp",
+          "images/IMG-BASE-049_opt_B.webp",
+          "images/IMG-BASE-049_opt_C.webp",
+          "images/IMG-BASE-049_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27473,19 +27473,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-050_opt_A.jpg",
-        "B": "images/IMG-BASE-050_opt_B.jpg",
-        "C": "images/IMG-BASE-050_opt_C.jpg",
-        "D": "images/IMG-BASE-050_opt_D.jpg"
+        "A": "images/IMG-BASE-050_opt_A.webp",
+        "B": "images/IMG-BASE-050_opt_B.webp",
+        "C": "images/IMG-BASE-050_opt_C.webp",
+        "D": "images/IMG-BASE-050_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-050_opt_A.jpg",
-          "images/IMG-BASE-050_opt_B.jpg",
-          "images/IMG-BASE-050_opt_C.jpg",
-          "images/IMG-BASE-050_opt_D.jpg"
+          "images/IMG-BASE-050_opt_A.webp",
+          "images/IMG-BASE-050_opt_B.webp",
+          "images/IMG-BASE-050_opt_C.webp",
+          "images/IMG-BASE-050_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-050-051",
@@ -27539,19 +27539,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-051_opt_A.jpg",
-        "B": "images/IMG-BASE-051_opt_B.jpg",
-        "C": "images/IMG-BASE-051_opt_C.jpg",
-        "D": "images/IMG-BASE-051_opt_D.jpg"
+        "A": "images/IMG-BASE-051_opt_A.webp",
+        "B": "images/IMG-BASE-051_opt_B.webp",
+        "C": "images/IMG-BASE-051_opt_C.webp",
+        "D": "images/IMG-BASE-051_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-051_opt_A.jpg",
-          "images/IMG-BASE-051_opt_B.jpg",
-          "images/IMG-BASE-051_opt_C.jpg",
-          "images/IMG-BASE-051_opt_D.jpg"
+          "images/IMG-BASE-051_opt_A.webp",
+          "images/IMG-BASE-051_opt_B.webp",
+          "images/IMG-BASE-051_opt_C.webp",
+          "images/IMG-BASE-051_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-050-051",
@@ -27603,14 +27603,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-052_stem.jpg"
+        "images/IMG-BASE-052_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-052_stem.jpg"
+          "images/IMG-BASE-052_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27663,14 +27663,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-053_stem.jpg"
+        "images/IMG-BASE-053_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-053_stem.jpg"
+          "images/IMG-BASE-053_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -27723,14 +27723,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-054_stem.jpg"
+        "images/IMG-BASE-054_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-054_stem.jpg"
+          "images/IMG-BASE-054_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-002-054-056",
@@ -27782,14 +27782,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-055_stem.jpg"
+        "images/IMG-BASE-055_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-055_stem.jpg"
+          "images/IMG-BASE-055_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-055-057",
@@ -27842,14 +27842,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-056_stem.jpg"
+        "images/IMG-BASE-056_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-056_stem.jpg"
+          "images/IMG-BASE-056_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-002-054-056",
@@ -27901,14 +27901,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-057_stem.jpg"
+        "images/IMG-BASE-057_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-057_stem.jpg"
+          "images/IMG-BASE-057_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-055-057",
@@ -27961,14 +27961,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-058_stem.jpg"
+        "images/IMG-BASE-058_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-058_stem.jpg"
+          "images/IMG-BASE-058_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-020-058-059",
@@ -28021,14 +28021,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-059_stem.jpg"
+        "images/IMG-BASE-059_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-059_stem.jpg"
+          "images/IMG-BASE-059_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-020-058-059",
@@ -28080,14 +28080,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-060_stem.jpg"
+        "images/IMG-BASE-060_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-060_stem.jpg"
+          "images/IMG-BASE-060_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28140,14 +28140,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-061_stem.jpg"
+        "images/IMG-BASE-061_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-061_stem.jpg"
+          "images/IMG-BASE-061_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28199,14 +28199,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-062_stem.jpg"
+        "images/IMG-BASE-062_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-062_stem.jpg"
+          "images/IMG-BASE-062_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-062-063",
@@ -28259,14 +28259,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-063_stem.jpg"
+        "images/IMG-BASE-063_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-063_stem.jpg"
+          "images/IMG-BASE-063_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-062-063",
@@ -28316,14 +28316,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-064_stem.jpg"
+        "images/IMG-BASE-064_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-064_stem.jpg"
+          "images/IMG-BASE-064_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-064-065",
@@ -28374,14 +28374,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-065_stem.jpg"
+        "images/IMG-BASE-065_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-065_stem.jpg"
+          "images/IMG-BASE-065_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-064-065",
@@ -28435,19 +28435,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-066_opt_A.jpg",
-        "B": "images/IMG-BASE-066_opt_B.jpg",
-        "C": "images/IMG-BASE-066_opt_C.jpg",
-        "D": "images/IMG-BASE-066_opt_D.jpg"
+        "A": "images/IMG-BASE-066_opt_A.webp",
+        "B": "images/IMG-BASE-066_opt_B.webp",
+        "C": "images/IMG-BASE-066_opt_C.webp",
+        "D": "images/IMG-BASE-066_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-066_opt_A.jpg",
-          "images/IMG-BASE-066_opt_B.jpg",
-          "images/IMG-BASE-066_opt_C.jpg",
-          "images/IMG-BASE-066_opt_D.jpg"
+          "images/IMG-BASE-066_opt_A.webp",
+          "images/IMG-BASE-066_opt_B.webp",
+          "images/IMG-BASE-066_opt_C.webp",
+          "images/IMG-BASE-066_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-066-067",
@@ -28500,19 +28500,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-067_opt_A.jpg",
-        "B": "images/IMG-BASE-067_opt_B.jpg",
-        "C": "images/IMG-BASE-067_opt_C.jpg",
-        "D": "images/IMG-BASE-067_opt_D.jpg"
+        "A": "images/IMG-BASE-067_opt_A.webp",
+        "B": "images/IMG-BASE-067_opt_B.webp",
+        "C": "images/IMG-BASE-067_opt_C.webp",
+        "D": "images/IMG-BASE-067_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-067_opt_A.jpg",
-          "images/IMG-BASE-067_opt_B.jpg",
-          "images/IMG-BASE-067_opt_C.jpg",
-          "images/IMG-BASE-067_opt_D.jpg"
+          "images/IMG-BASE-067_opt_A.webp",
+          "images/IMG-BASE-067_opt_B.webp",
+          "images/IMG-BASE-067_opt_C.webp",
+          "images/IMG-BASE-067_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-066-067",
@@ -28566,19 +28566,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-068_opt_A.jpg",
-        "B": "images/IMG-BASE-068_opt_B.jpg",
-        "C": "images/IMG-BASE-068_opt_C.jpg",
-        "D": "images/IMG-BASE-068_opt_D.jpg"
+        "A": "images/IMG-BASE-068_opt_A.webp",
+        "B": "images/IMG-BASE-068_opt_B.webp",
+        "C": "images/IMG-BASE-068_opt_C.webp",
+        "D": "images/IMG-BASE-068_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-068_opt_A.jpg",
-          "images/IMG-BASE-068_opt_B.jpg",
-          "images/IMG-BASE-068_opt_C.jpg",
-          "images/IMG-BASE-068_opt_D.jpg"
+          "images/IMG-BASE-068_opt_A.webp",
+          "images/IMG-BASE-068_opt_B.webp",
+          "images/IMG-BASE-068_opt_C.webp",
+          "images/IMG-BASE-068_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28631,14 +28631,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-069_stem.jpg"
+        "images/IMG-BASE-069_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-069_stem.jpg"
+          "images/IMG-BASE-069_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28690,14 +28690,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-070_stem.jpg"
+        "images/IMG-BASE-070_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-070_stem.jpg"
+          "images/IMG-BASE-070_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28749,14 +28749,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-071_stem.jpg"
+        "images/IMG-BASE-071_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-071_stem.jpg"
+          "images/IMG-BASE-071_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28809,14 +28809,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-072_stem.jpg"
+        "images/IMG-BASE-072_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-072_stem.jpg"
+          "images/IMG-BASE-072_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28868,14 +28868,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-073_stem.jpg"
+        "images/IMG-BASE-073_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-073_stem.jpg"
+          "images/IMG-BASE-073_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28928,14 +28928,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-074_stem.jpg"
+        "images/IMG-BASE-074_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-074_stem.jpg"
+          "images/IMG-BASE-074_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -28988,14 +28988,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-075_stem.jpg"
+        "images/IMG-BASE-075_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-075_stem.jpg"
+          "images/IMG-BASE-075_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29049,19 +29049,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-076_opt_A.jpg",
-        "B": "images/IMG-BASE-076_opt_B.jpg",
-        "C": "images/IMG-BASE-076_opt_C.jpg",
-        "D": "images/IMG-BASE-076_opt_D.jpg"
+        "A": "images/IMG-BASE-076_opt_A.webp",
+        "B": "images/IMG-BASE-076_opt_B.webp",
+        "C": "images/IMG-BASE-076_opt_C.webp",
+        "D": "images/IMG-BASE-076_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-076_opt_A.jpg",
-          "images/IMG-BASE-076_opt_B.jpg",
-          "images/IMG-BASE-076_opt_C.jpg",
-          "images/IMG-BASE-076_opt_D.jpg"
+          "images/IMG-BASE-076_opt_A.webp",
+          "images/IMG-BASE-076_opt_B.webp",
+          "images/IMG-BASE-076_opt_C.webp",
+          "images/IMG-BASE-076_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29116,19 +29116,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-077_opt_A.jpg",
-        "B": "images/IMG-BASE-077_opt_B.jpg",
-        "C": "images/IMG-BASE-077_opt_C.jpg",
-        "D": "images/IMG-BASE-077_opt_D.jpg"
+        "A": "images/IMG-BASE-077_opt_A.webp",
+        "B": "images/IMG-BASE-077_opt_B.webp",
+        "C": "images/IMG-BASE-077_opt_C.webp",
+        "D": "images/IMG-BASE-077_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-077_opt_A.jpg",
-          "images/IMG-BASE-077_opt_B.jpg",
-          "images/IMG-BASE-077_opt_C.jpg",
-          "images/IMG-BASE-077_opt_D.jpg"
+          "images/IMG-BASE-077_opt_A.webp",
+          "images/IMG-BASE-077_opt_B.webp",
+          "images/IMG-BASE-077_opt_C.webp",
+          "images/IMG-BASE-077_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29180,14 +29180,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-078_stem.jpg"
+        "images/IMG-BASE-078_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-078_stem.jpg"
+          "images/IMG-BASE-078_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29240,14 +29240,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-079_stem.jpg"
+        "images/IMG-BASE-079_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-079_stem.jpg"
+          "images/IMG-BASE-079_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29299,14 +29299,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-080_stem.jpg"
+        "images/IMG-BASE-080_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-080_stem.jpg"
+          "images/IMG-BASE-080_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29359,14 +29359,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-081_stem.jpg"
+        "images/IMG-BASE-081_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-081_stem.jpg"
+          "images/IMG-BASE-081_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29419,19 +29419,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-082_opt_A.jpg",
-        "B": "images/IMG-BASE-082_opt_B.jpg",
-        "C": "images/IMG-BASE-082_opt_C.jpg",
-        "D": "images/IMG-BASE-082_opt_D.jpg"
+        "A": "images/IMG-BASE-082_opt_A.webp",
+        "B": "images/IMG-BASE-082_opt_B.webp",
+        "C": "images/IMG-BASE-082_opt_C.webp",
+        "D": "images/IMG-BASE-082_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-082_opt_A.jpg",
-          "images/IMG-BASE-082_opt_B.jpg",
-          "images/IMG-BASE-082_opt_C.jpg",
-          "images/IMG-BASE-082_opt_D.jpg"
+          "images/IMG-BASE-082_opt_A.webp",
+          "images/IMG-BASE-082_opt_B.webp",
+          "images/IMG-BASE-082_opt_C.webp",
+          "images/IMG-BASE-082_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29484,14 +29484,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-083_stem.jpg"
+        "images/IMG-BASE-083_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-083_stem.jpg"
+          "images/IMG-BASE-083_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29543,14 +29543,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-084_stem.jpg"
+        "images/IMG-BASE-084_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-084_stem.jpg"
+          "images/IMG-BASE-084_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29602,14 +29602,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-085_stem.jpg"
+        "images/IMG-BASE-085_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-085_stem.jpg"
+          "images/IMG-BASE-085_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29662,14 +29662,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-086_stem.jpg"
+        "images/IMG-BASE-086_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-086_stem.jpg"
+          "images/IMG-BASE-086_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29722,14 +29722,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-087_stem.jpg"
+        "images/IMG-BASE-087_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-087_stem.jpg"
+          "images/IMG-BASE-087_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29781,14 +29781,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-088_stem.jpg"
+        "images/IMG-BASE-088_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-088_stem.jpg"
+          "images/IMG-BASE-088_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29841,14 +29841,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-089_stem.jpg"
+        "images/IMG-BASE-089_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-089_stem.jpg"
+          "images/IMG-BASE-089_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29901,14 +29901,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-090_stem.jpg"
+        "images/IMG-BASE-090_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-090_stem.jpg"
+          "images/IMG-BASE-090_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -29960,14 +29960,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-091_stem.jpg"
+        "images/IMG-BASE-091_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-091_stem.jpg"
+          "images/IMG-BASE-091_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30020,14 +30020,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-092_stem.jpg"
+        "images/IMG-BASE-092_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-092_stem.jpg"
+          "images/IMG-BASE-092_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30079,14 +30079,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-093_stem.jpg"
+        "images/IMG-BASE-093_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-093_stem.jpg"
+          "images/IMG-BASE-093_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30139,14 +30139,14 @@
       "score_value": 2,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-094_stem.jpg"
+        "images/IMG-BASE-094_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-094_stem.jpg"
+          "images/IMG-BASE-094_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30201,14 +30201,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-095_stem.jpg"
+        "images/IMG-BASE-095_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-095_stem.jpg"
+          "images/IMG-BASE-095_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30263,14 +30263,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-096_stem.jpg"
+        "images/IMG-BASE-096_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-096_stem.jpg"
+          "images/IMG-BASE-096_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30323,14 +30323,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-097_stem.jpg"
+        "images/IMG-BASE-097_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-097_stem.jpg"
+          "images/IMG-BASE-097_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30384,14 +30384,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-098_stem.jpg"
+        "images/IMG-BASE-098_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-098_stem.jpg"
+          "images/IMG-BASE-098_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30447,14 +30447,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-099_stem.jpg"
+        "images/IMG-BASE-099_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-099_stem.jpg"
+          "images/IMG-BASE-099_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30510,14 +30510,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-100_stem.jpg"
+        "images/IMG-BASE-100_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-100_stem.jpg"
+          "images/IMG-BASE-100_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30576,14 +30576,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-101_stem.jpg"
+        "images/IMG-BASE-101_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-101_stem.jpg"
+          "images/IMG-BASE-101_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30641,14 +30641,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-102_stem.jpg"
+        "images/IMG-BASE-102_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-102_stem.jpg"
+          "images/IMG-BASE-102_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30707,14 +30707,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-103_stem.jpg"
+        "images/IMG-BASE-103_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-103_stem.jpg"
+          "images/IMG-BASE-103_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30777,14 +30777,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-104_stem.jpg"
+        "images/IMG-BASE-104_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-104_stem.jpg"
+          "images/IMG-BASE-104_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30841,14 +30841,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-105_stem.jpg"
+        "images/IMG-BASE-105_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-105_stem.jpg"
+          "images/IMG-BASE-105_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30903,14 +30903,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-106_stem.jpg"
+        "images/IMG-BASE-106_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-106_stem.jpg"
+          "images/IMG-BASE-106_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -30966,14 +30966,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-107_stem.jpg"
+        "images/IMG-BASE-107_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-107_stem.jpg"
+          "images/IMG-BASE-107_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31026,14 +31026,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-108_stem.jpg"
+        "images/IMG-BASE-108_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-108_stem.jpg"
+          "images/IMG-BASE-108_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31092,14 +31092,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-109_stem.jpg"
+        "images/IMG-BASE-109_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-109_stem.jpg"
+          "images/IMG-BASE-109_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31156,14 +31156,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-110_stem.jpg"
+        "images/IMG-BASE-110_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-110_stem.jpg"
+          "images/IMG-BASE-110_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31219,14 +31219,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-111_stem.jpg"
+        "images/IMG-BASE-111_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-111_stem.jpg"
+          "images/IMG-BASE-111_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31282,14 +31282,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-112_stem.jpg"
+        "images/IMG-BASE-112_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-112_stem.jpg"
+          "images/IMG-BASE-112_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31347,14 +31347,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-113_stem.jpg"
+        "images/IMG-BASE-113_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-113_stem.jpg"
+          "images/IMG-BASE-113_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31411,14 +31411,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-114_stem.jpg"
+        "images/IMG-BASE-114_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-114_stem.jpg"
+          "images/IMG-BASE-114_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31477,14 +31477,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-115_stem.jpg"
+        "images/IMG-BASE-115_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-115_stem.jpg"
+          "images/IMG-BASE-115_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31541,14 +31541,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-116_stem.jpg"
+        "images/IMG-BASE-116_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-116_stem.jpg"
+          "images/IMG-BASE-116_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31606,14 +31606,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-117_stem.jpg"
+        "images/IMG-BASE-117_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-117_stem.jpg"
+          "images/IMG-BASE-117_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31670,14 +31670,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-118_stem.jpg"
+        "images/IMG-BASE-118_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-118_stem.jpg"
+          "images/IMG-BASE-118_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31733,19 +31733,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-119_opt_A.jpg",
-        "B": "images/IMG-BASE-119_opt_B.jpg",
-        "C": "images/IMG-BASE-119_opt_C.jpg",
-        "D": "images/IMG-BASE-119_opt_D.jpg"
+        "A": "images/IMG-BASE-119_opt_A.webp",
+        "B": "images/IMG-BASE-119_opt_B.webp",
+        "C": "images/IMG-BASE-119_opt_C.webp",
+        "D": "images/IMG-BASE-119_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-119_opt_A.jpg",
-          "images/IMG-BASE-119_opt_B.jpg",
-          "images/IMG-BASE-119_opt_C.jpg",
-          "images/IMG-BASE-119_opt_D.jpg"
+          "images/IMG-BASE-119_opt_A.webp",
+          "images/IMG-BASE-119_opt_B.webp",
+          "images/IMG-BASE-119_opt_C.webp",
+          "images/IMG-BASE-119_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31802,19 +31802,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-120_opt_A.jpg",
-        "B": "images/IMG-BASE-120_opt_B.jpg",
-        "C": "images/IMG-BASE-120_opt_C.jpg",
-        "D": "images/IMG-BASE-120_opt_D.jpg"
+        "A": "images/IMG-BASE-120_opt_A.webp",
+        "B": "images/IMG-BASE-120_opt_B.webp",
+        "C": "images/IMG-BASE-120_opt_C.webp",
+        "D": "images/IMG-BASE-120_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-120_opt_A.jpg",
-          "images/IMG-BASE-120_opt_B.jpg",
-          "images/IMG-BASE-120_opt_C.jpg",
-          "images/IMG-BASE-120_opt_D.jpg"
+          "images/IMG-BASE-120_opt_A.webp",
+          "images/IMG-BASE-120_opt_B.webp",
+          "images/IMG-BASE-120_opt_C.webp",
+          "images/IMG-BASE-120_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31870,19 +31870,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-121_opt_A.jpg",
-        "B": "images/IMG-BASE-121_opt_B.jpg",
-        "C": "images/IMG-BASE-121_opt_C.jpg",
-        "D": "images/IMG-BASE-121_opt_D.jpg"
+        "A": "images/IMG-BASE-121_opt_A.webp",
+        "B": "images/IMG-BASE-121_opt_B.webp",
+        "C": "images/IMG-BASE-121_opt_C.webp",
+        "D": "images/IMG-BASE-121_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-121_opt_A.jpg",
-          "images/IMG-BASE-121_opt_B.jpg",
-          "images/IMG-BASE-121_opt_C.jpg",
-          "images/IMG-BASE-121_opt_D.jpg"
+          "images/IMG-BASE-121_opt_A.webp",
+          "images/IMG-BASE-121_opt_B.webp",
+          "images/IMG-BASE-121_opt_C.webp",
+          "images/IMG-BASE-121_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -31937,19 +31937,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-122_opt_A.jpg",
-        "B": "images/IMG-BASE-122_opt_B.jpg",
-        "C": "images/IMG-BASE-122_opt_C.jpg",
-        "D": "images/IMG-BASE-122_opt_D.jpg"
+        "A": "images/IMG-BASE-122_opt_A.webp",
+        "B": "images/IMG-BASE-122_opt_B.webp",
+        "C": "images/IMG-BASE-122_opt_C.webp",
+        "D": "images/IMG-BASE-122_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-122_opt_A.jpg",
-          "images/IMG-BASE-122_opt_B.jpg",
-          "images/IMG-BASE-122_opt_C.jpg",
-          "images/IMG-BASE-122_opt_D.jpg"
+          "images/IMG-BASE-122_opt_A.webp",
+          "images/IMG-BASE-122_opt_B.webp",
+          "images/IMG-BASE-122_opt_C.webp",
+          "images/IMG-BASE-122_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32006,19 +32006,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-123_opt_A.jpg",
-        "B": "images/IMG-BASE-123_opt_B.jpg",
-        "C": "images/IMG-BASE-123_opt_C.jpg",
-        "D": "images/IMG-BASE-123_opt_D.jpg"
+        "A": "images/IMG-BASE-123_opt_A.webp",
+        "B": "images/IMG-BASE-123_opt_B.webp",
+        "C": "images/IMG-BASE-123_opt_C.webp",
+        "D": "images/IMG-BASE-123_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-123_opt_A.jpg",
-          "images/IMG-BASE-123_opt_B.jpg",
-          "images/IMG-BASE-123_opt_C.jpg",
-          "images/IMG-BASE-123_opt_D.jpg"
+          "images/IMG-BASE-123_opt_A.webp",
+          "images/IMG-BASE-123_opt_B.webp",
+          "images/IMG-BASE-123_opt_C.webp",
+          "images/IMG-BASE-123_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32075,19 +32075,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-124_opt_A.jpg",
-        "B": "images/IMG-BASE-124_opt_B.jpg",
-        "C": "images/IMG-BASE-124_opt_C.jpg",
-        "D": "images/IMG-BASE-124_opt_D.jpg"
+        "A": "images/IMG-BASE-124_opt_A.webp",
+        "B": "images/IMG-BASE-124_opt_B.webp",
+        "C": "images/IMG-BASE-124_opt_C.webp",
+        "D": "images/IMG-BASE-124_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-124_opt_A.jpg",
-          "images/IMG-BASE-124_opt_B.jpg",
-          "images/IMG-BASE-124_opt_C.jpg",
-          "images/IMG-BASE-124_opt_D.jpg"
+          "images/IMG-BASE-124_opt_A.webp",
+          "images/IMG-BASE-124_opt_B.webp",
+          "images/IMG-BASE-124_opt_C.webp",
+          "images/IMG-BASE-124_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32142,19 +32142,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-125_opt_A.jpg",
-        "B": "images/IMG-BASE-125_opt_B.jpg",
-        "C": "images/IMG-BASE-125_opt_C.jpg",
-        "D": "images/IMG-BASE-125_opt_D.jpg"
+        "A": "images/IMG-BASE-125_opt_A.webp",
+        "B": "images/IMG-BASE-125_opt_B.webp",
+        "C": "images/IMG-BASE-125_opt_C.webp",
+        "D": "images/IMG-BASE-125_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-125_opt_A.jpg",
-          "images/IMG-BASE-125_opt_B.jpg",
-          "images/IMG-BASE-125_opt_C.jpg",
-          "images/IMG-BASE-125_opt_D.jpg"
+          "images/IMG-BASE-125_opt_A.webp",
+          "images/IMG-BASE-125_opt_B.webp",
+          "images/IMG-BASE-125_opt_C.webp",
+          "images/IMG-BASE-125_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32210,14 +32210,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-126_stem.jpg"
+        "images/IMG-BASE-126_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-126_stem.jpg"
+          "images/IMG-BASE-126_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32274,19 +32274,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-127_opt_A.jpg",
-        "B": "images/IMG-BASE-127_opt_B.jpg",
-        "C": "images/IMG-BASE-127_opt_C.jpg",
-        "D": "images/IMG-BASE-127_opt_D.jpg"
+        "A": "images/IMG-BASE-127_opt_A.webp",
+        "B": "images/IMG-BASE-127_opt_B.webp",
+        "C": "images/IMG-BASE-127_opt_C.webp",
+        "D": "images/IMG-BASE-127_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-127_opt_A.jpg",
-          "images/IMG-BASE-127_opt_B.jpg",
-          "images/IMG-BASE-127_opt_C.jpg",
-          "images/IMG-BASE-127_opt_D.jpg"
+          "images/IMG-BASE-127_opt_A.webp",
+          "images/IMG-BASE-127_opt_B.webp",
+          "images/IMG-BASE-127_opt_C.webp",
+          "images/IMG-BASE-127_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32342,19 +32342,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-128_opt_A.jpg",
-        "B": "images/IMG-BASE-128_opt_B.jpg",
-        "C": "images/IMG-BASE-128_opt_C.jpg",
-        "D": "images/IMG-BASE-128_opt_D.jpg"
+        "A": "images/IMG-BASE-128_opt_A.webp",
+        "B": "images/IMG-BASE-128_opt_B.webp",
+        "C": "images/IMG-BASE-128_opt_C.webp",
+        "D": "images/IMG-BASE-128_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-128_opt_A.jpg",
-          "images/IMG-BASE-128_opt_B.jpg",
-          "images/IMG-BASE-128_opt_C.jpg",
-          "images/IMG-BASE-128_opt_D.jpg"
+          "images/IMG-BASE-128_opt_A.webp",
+          "images/IMG-BASE-128_opt_B.webp",
+          "images/IMG-BASE-128_opt_C.webp",
+          "images/IMG-BASE-128_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-128-197-198-199-201",
@@ -32410,19 +32410,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-129_opt_A.jpg",
-        "B": "images/IMG-BASE-129_opt_B.jpg",
-        "C": "images/IMG-BASE-129_opt_C.jpg",
-        "D": "images/IMG-BASE-129_opt_D.jpg"
+        "A": "images/IMG-BASE-129_opt_A.webp",
+        "B": "images/IMG-BASE-129_opt_B.webp",
+        "C": "images/IMG-BASE-129_opt_C.webp",
+        "D": "images/IMG-BASE-129_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-129_opt_A.jpg",
-          "images/IMG-BASE-129_opt_B.jpg",
-          "images/IMG-BASE-129_opt_C.jpg",
-          "images/IMG-BASE-129_opt_D.jpg"
+          "images/IMG-BASE-129_opt_A.webp",
+          "images/IMG-BASE-129_opt_B.webp",
+          "images/IMG-BASE-129_opt_C.webp",
+          "images/IMG-BASE-129_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32477,14 +32477,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-130_stem.jpg"
+        "images/IMG-BASE-130_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-130_stem.jpg"
+          "images/IMG-BASE-130_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32541,19 +32541,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-131_opt_A.jpg",
-        "B": "images/IMG-BASE-131_opt_B.jpg",
-        "C": "images/IMG-BASE-131_opt_C.jpg",
-        "D": "images/IMG-BASE-131_opt_D.jpg"
+        "A": "images/IMG-BASE-131_opt_A.webp",
+        "B": "images/IMG-BASE-131_opt_B.webp",
+        "C": "images/IMG-BASE-131_opt_C.webp",
+        "D": "images/IMG-BASE-131_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-131_opt_A.jpg",
-          "images/IMG-BASE-131_opt_B.jpg",
-          "images/IMG-BASE-131_opt_C.jpg",
-          "images/IMG-BASE-131_opt_D.jpg"
+          "images/IMG-BASE-131_opt_A.webp",
+          "images/IMG-BASE-131_opt_B.webp",
+          "images/IMG-BASE-131_opt_C.webp",
+          "images/IMG-BASE-131_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32610,14 +32610,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-132_stem.jpg"
+        "images/IMG-BASE-132_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-132_stem.jpg"
+          "images/IMG-BASE-132_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32672,14 +32672,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-133_stem.jpg"
+        "images/IMG-BASE-133_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-133_stem.jpg"
+          "images/IMG-BASE-133_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32736,14 +32736,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-134_stem.jpg"
+        "images/IMG-BASE-134_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-134_stem.jpg"
+          "images/IMG-BASE-134_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32799,14 +32799,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-135_stem.jpg"
+        "images/IMG-BASE-135_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-135_stem.jpg"
+          "images/IMG-BASE-135_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32863,14 +32863,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-136_stem.jpg"
+        "images/IMG-BASE-136_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-136_stem.jpg"
+          "images/IMG-BASE-136_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32929,14 +32929,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-137_stem.jpg"
+        "images/IMG-BASE-137_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-137_stem.jpg"
+          "images/IMG-BASE-137_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -32992,14 +32992,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-138_stem.jpg"
+        "images/IMG-BASE-138_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-138_stem.jpg"
+          "images/IMG-BASE-138_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33057,14 +33057,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-139_stem.jpg"
+        "images/IMG-BASE-139_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-139_stem.jpg"
+          "images/IMG-BASE-139_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33120,14 +33120,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-140_stem.jpg"
+        "images/IMG-BASE-140_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-140_stem.jpg"
+          "images/IMG-BASE-140_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33182,14 +33182,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-141_stem.jpg"
+        "images/IMG-BASE-141_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-141_stem.jpg"
+          "images/IMG-BASE-141_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33246,19 +33246,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-142_opt_A.jpg",
-        "B": "images/IMG-BASE-142_opt_B.jpg",
-        "C": "images/IMG-BASE-142_opt_C.jpg",
-        "D": "images/IMG-BASE-142_opt_D.jpg"
+        "A": "images/IMG-BASE-142_opt_A.webp",
+        "B": "images/IMG-BASE-142_opt_B.webp",
+        "C": "images/IMG-BASE-142_opt_C.webp",
+        "D": "images/IMG-BASE-142_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-142_opt_A.jpg",
-          "images/IMG-BASE-142_opt_B.jpg",
-          "images/IMG-BASE-142_opt_C.jpg",
-          "images/IMG-BASE-142_opt_D.jpg"
+          "images/IMG-BASE-142_opt_A.webp",
+          "images/IMG-BASE-142_opt_B.webp",
+          "images/IMG-BASE-142_opt_C.webp",
+          "images/IMG-BASE-142_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33314,19 +33314,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-143_opt_A.jpg",
-        "B": "images/IMG-BASE-143_opt_B.jpg",
-        "C": "images/IMG-BASE-143_opt_C.jpg",
-        "D": "images/IMG-BASE-143_opt_D.jpg"
+        "A": "images/IMG-BASE-143_opt_A.webp",
+        "B": "images/IMG-BASE-143_opt_B.webp",
+        "C": "images/IMG-BASE-143_opt_C.webp",
+        "D": "images/IMG-BASE-143_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-143_opt_A.jpg",
-          "images/IMG-BASE-143_opt_B.jpg",
-          "images/IMG-BASE-143_opt_C.jpg",
-          "images/IMG-BASE-143_opt_D.jpg"
+          "images/IMG-BASE-143_opt_A.webp",
+          "images/IMG-BASE-143_opt_B.webp",
+          "images/IMG-BASE-143_opt_C.webp",
+          "images/IMG-BASE-143_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33383,19 +33383,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-144_opt_A.jpg",
-        "B": "images/IMG-BASE-144_opt_B.jpg",
-        "C": "images/IMG-BASE-144_opt_C.jpg",
-        "D": "images/IMG-BASE-144_opt_D.jpg"
+        "A": "images/IMG-BASE-144_opt_A.webp",
+        "B": "images/IMG-BASE-144_opt_B.webp",
+        "C": "images/IMG-BASE-144_opt_C.webp",
+        "D": "images/IMG-BASE-144_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-144_opt_A.jpg",
-          "images/IMG-BASE-144_opt_B.jpg",
-          "images/IMG-BASE-144_opt_C.jpg",
-          "images/IMG-BASE-144_opt_D.jpg"
+          "images/IMG-BASE-144_opt_A.webp",
+          "images/IMG-BASE-144_opt_B.webp",
+          "images/IMG-BASE-144_opt_C.webp",
+          "images/IMG-BASE-144_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33452,19 +33452,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-145_opt_A.jpg",
-        "B": "images/IMG-BASE-145_opt_B.jpg",
-        "C": "images/IMG-BASE-145_opt_C.jpg",
-        "D": "images/IMG-BASE-145_opt_D.jpg"
+        "A": "images/IMG-BASE-145_opt_A.webp",
+        "B": "images/IMG-BASE-145_opt_B.webp",
+        "C": "images/IMG-BASE-145_opt_C.webp",
+        "D": "images/IMG-BASE-145_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-145_opt_A.jpg",
-          "images/IMG-BASE-145_opt_B.jpg",
-          "images/IMG-BASE-145_opt_C.jpg",
-          "images/IMG-BASE-145_opt_D.jpg"
+          "images/IMG-BASE-145_opt_A.webp",
+          "images/IMG-BASE-145_opt_B.webp",
+          "images/IMG-BASE-145_opt_C.webp",
+          "images/IMG-BASE-145_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-037-145",
@@ -33519,14 +33519,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-146_stem.jpg"
+        "images/IMG-BASE-146_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-146_stem.jpg"
+          "images/IMG-BASE-146_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33581,14 +33581,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-147_stem.jpg"
+        "images/IMG-BASE-147_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-147_stem.jpg"
+          "images/IMG-BASE-147_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33644,14 +33644,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-148_stem.jpg"
+        "images/IMG-BASE-148_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-148_stem.jpg"
+          "images/IMG-BASE-148_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33705,14 +33705,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-149_stem.jpg"
+        "images/IMG-BASE-149_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-149_stem.jpg"
+          "images/IMG-BASE-149_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33768,19 +33768,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-150_opt_A.jpg",
-        "B": "images/IMG-BASE-150_opt_B.jpg",
-        "C": "images/IMG-BASE-150_opt_C.jpg",
-        "D": "images/IMG-BASE-150_opt_D.jpg"
+        "A": "images/IMG-BASE-150_opt_A.webp",
+        "B": "images/IMG-BASE-150_opt_B.webp",
+        "C": "images/IMG-BASE-150_opt_C.webp",
+        "D": "images/IMG-BASE-150_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-150_opt_A.jpg",
-          "images/IMG-BASE-150_opt_B.jpg",
-          "images/IMG-BASE-150_opt_C.jpg",
-          "images/IMG-BASE-150_opt_D.jpg"
+          "images/IMG-BASE-150_opt_A.webp",
+          "images/IMG-BASE-150_opt_B.webp",
+          "images/IMG-BASE-150_opt_C.webp",
+          "images/IMG-BASE-150_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-047-048-150",
@@ -33835,19 +33835,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-151_opt_A.jpg",
-        "B": "images/IMG-BASE-151_opt_B.jpg",
-        "C": "images/IMG-BASE-151_opt_C.jpg",
-        "D": "images/IMG-BASE-151_opt_D.jpg"
+        "A": "images/IMG-BASE-151_opt_A.webp",
+        "B": "images/IMG-BASE-151_opt_B.webp",
+        "C": "images/IMG-BASE-151_opt_C.webp",
+        "D": "images/IMG-BASE-151_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-151_opt_A.jpg",
-          "images/IMG-BASE-151_opt_B.jpg",
-          "images/IMG-BASE-151_opt_C.jpg",
-          "images/IMG-BASE-151_opt_D.jpg"
+          "images/IMG-BASE-151_opt_A.webp",
+          "images/IMG-BASE-151_opt_B.webp",
+          "images/IMG-BASE-151_opt_C.webp",
+          "images/IMG-BASE-151_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33903,14 +33903,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-152_stem.jpg"
+        "images/IMG-BASE-152_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-152_stem.jpg"
+          "images/IMG-BASE-152_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -33967,19 +33967,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-153_opt_A.jpg",
-        "B": "images/IMG-BASE-153_opt_B.jpg",
-        "C": "images/IMG-BASE-153_opt_C.jpg",
-        "D": "images/IMG-BASE-153_opt_D.jpg"
+        "A": "images/IMG-BASE-153_opt_A.webp",
+        "B": "images/IMG-BASE-153_opt_B.webp",
+        "C": "images/IMG-BASE-153_opt_C.webp",
+        "D": "images/IMG-BASE-153_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-153_opt_A.jpg",
-          "images/IMG-BASE-153_opt_B.jpg",
-          "images/IMG-BASE-153_opt_C.jpg",
-          "images/IMG-BASE-153_opt_D.jpg"
+          "images/IMG-BASE-153_opt_A.webp",
+          "images/IMG-BASE-153_opt_B.webp",
+          "images/IMG-BASE-153_opt_C.webp",
+          "images/IMG-BASE-153_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34035,14 +34035,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-154_stem.jpg"
+        "images/IMG-BASE-154_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-154_stem.jpg"
+          "images/IMG-BASE-154_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34095,14 +34095,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-155_stem.jpg"
+        "images/IMG-BASE-155_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-155_stem.jpg"
+          "images/IMG-BASE-155_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34156,14 +34156,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-156_stem.jpg"
+        "images/IMG-BASE-156_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-156_stem.jpg"
+          "images/IMG-BASE-156_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34216,14 +34216,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-157_stem.jpg"
+        "images/IMG-BASE-157_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-157_stem.jpg"
+          "images/IMG-BASE-157_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34277,14 +34277,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-158_stem.jpg"
+        "images/IMG-BASE-158_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-158_stem.jpg"
+          "images/IMG-BASE-158_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34337,14 +34337,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-159_stem.jpg"
+        "images/IMG-BASE-159_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-159_stem.jpg"
+          "images/IMG-BASE-159_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34397,14 +34397,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-160_stem.jpg"
+        "images/IMG-BASE-160_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-160_stem.jpg"
+          "images/IMG-BASE-160_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34458,14 +34458,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-161_stem.jpg"
+        "images/IMG-BASE-161_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-161_stem.jpg"
+          "images/IMG-BASE-161_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34523,19 +34523,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-162_opt_A.jpg",
-        "B": "images/IMG-BASE-162_opt_B.jpg",
-        "C": "images/IMG-BASE-162_opt_C.jpg",
-        "D": "images/IMG-BASE-162_opt_D.jpg"
+        "A": "images/IMG-BASE-162_opt_A.webp",
+        "B": "images/IMG-BASE-162_opt_B.webp",
+        "C": "images/IMG-BASE-162_opt_C.webp",
+        "D": "images/IMG-BASE-162_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-162_opt_A.jpg",
-          "images/IMG-BASE-162_opt_B.jpg",
-          "images/IMG-BASE-162_opt_C.jpg",
-          "images/IMG-BASE-162_opt_D.jpg"
+          "images/IMG-BASE-162_opt_A.webp",
+          "images/IMG-BASE-162_opt_B.webp",
+          "images/IMG-BASE-162_opt_C.webp",
+          "images/IMG-BASE-162_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34590,14 +34590,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-163_stem.jpg"
+        "images/IMG-BASE-163_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-163_stem.jpg"
+          "images/IMG-BASE-163_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34653,14 +34653,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-164_stem.jpg"
+        "images/IMG-BASE-164_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-164_stem.jpg"
+          "images/IMG-BASE-164_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34713,14 +34713,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-165_stem.jpg"
+        "images/IMG-BASE-165_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-165_stem.jpg"
+          "images/IMG-BASE-165_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34777,19 +34777,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-166_opt_A.jpg",
-        "B": "images/IMG-BASE-166_opt_B.jpg",
-        "C": "images/IMG-BASE-166_opt_C.jpg",
-        "D": "images/IMG-BASE-166_opt_D.jpg"
+        "A": "images/IMG-BASE-166_opt_A.webp",
+        "B": "images/IMG-BASE-166_opt_B.webp",
+        "C": "images/IMG-BASE-166_opt_C.webp",
+        "D": "images/IMG-BASE-166_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-166_opt_A.jpg",
-          "images/IMG-BASE-166_opt_B.jpg",
-          "images/IMG-BASE-166_opt_C.jpg",
-          "images/IMG-BASE-166_opt_D.jpg"
+          "images/IMG-BASE-166_opt_A.webp",
+          "images/IMG-BASE-166_opt_B.webp",
+          "images/IMG-BASE-166_opt_C.webp",
+          "images/IMG-BASE-166_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34843,14 +34843,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-167_stem.jpg"
+        "images/IMG-BASE-167_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-167_stem.jpg"
+          "images/IMG-BASE-167_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34903,14 +34903,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-168_stem.jpg"
+        "images/IMG-BASE-168_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-168_stem.jpg"
+          "images/IMG-BASE-168_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -34964,14 +34964,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-169_stem.jpg"
+        "images/IMG-BASE-169_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-169_stem.jpg"
+          "images/IMG-BASE-169_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35024,14 +35024,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-170_stem.jpg"
+        "images/IMG-BASE-170_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-170_stem.jpg"
+          "images/IMG-BASE-170_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35084,14 +35084,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-171_stem.jpg"
+        "images/IMG-BASE-171_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-171_stem.jpg"
+          "images/IMG-BASE-171_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35144,14 +35144,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-172_stem.jpg"
+        "images/IMG-BASE-172_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-172_stem.jpg"
+          "images/IMG-BASE-172_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35207,14 +35207,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-173_stem.jpg"
+        "images/IMG-BASE-173_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-173_stem.jpg"
+          "images/IMG-BASE-173_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35267,14 +35267,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-174_stem.jpg"
+        "images/IMG-BASE-174_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-174_stem.jpg"
+          "images/IMG-BASE-174_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35327,14 +35327,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-175_stem.jpg"
+        "images/IMG-BASE-175_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-175_stem.jpg"
+          "images/IMG-BASE-175_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35387,14 +35387,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-176_stem.jpg"
+        "images/IMG-BASE-176_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-176_stem.jpg"
+          "images/IMG-BASE-176_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35449,19 +35449,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-177_opt_A.jpg",
-        "B": "images/IMG-BASE-177_opt_B.jpg",
-        "C": "images/IMG-BASE-177_opt_C.jpg",
-        "D": "images/IMG-BASE-177_opt_D.jpg"
+        "A": "images/IMG-BASE-177_opt_A.webp",
+        "B": "images/IMG-BASE-177_opt_B.webp",
+        "C": "images/IMG-BASE-177_opt_C.webp",
+        "D": "images/IMG-BASE-177_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-177_opt_A.jpg",
-          "images/IMG-BASE-177_opt_B.jpg",
-          "images/IMG-BASE-177_opt_C.jpg",
-          "images/IMG-BASE-177_opt_D.jpg"
+          "images/IMG-BASE-177_opt_A.webp",
+          "images/IMG-BASE-177_opt_B.webp",
+          "images/IMG-BASE-177_opt_C.webp",
+          "images/IMG-BASE-177_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35517,19 +35517,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-178_opt_A.jpg",
-        "B": "images/IMG-BASE-178_opt_B.jpg",
-        "C": "images/IMG-BASE-178_opt_C.jpg",
-        "D": "images/IMG-BASE-178_opt_D.jpg"
+        "A": "images/IMG-BASE-178_opt_A.webp",
+        "B": "images/IMG-BASE-178_opt_B.webp",
+        "C": "images/IMG-BASE-178_opt_C.webp",
+        "D": "images/IMG-BASE-178_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-178_opt_A.jpg",
-          "images/IMG-BASE-178_opt_B.jpg",
-          "images/IMG-BASE-178_opt_C.jpg",
-          "images/IMG-BASE-178_opt_D.jpg"
+          "images/IMG-BASE-178_opt_A.webp",
+          "images/IMG-BASE-178_opt_B.webp",
+          "images/IMG-BASE-178_opt_C.webp",
+          "images/IMG-BASE-178_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35585,19 +35585,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-179_opt_A.jpg",
-        "B": "images/IMG-BASE-179_opt_B.jpg",
-        "C": "images/IMG-BASE-179_opt_C.jpg",
-        "D": "images/IMG-BASE-179_opt_D.jpg"
+        "A": "images/IMG-BASE-179_opt_A.webp",
+        "B": "images/IMG-BASE-179_opt_B.webp",
+        "C": "images/IMG-BASE-179_opt_C.webp",
+        "D": "images/IMG-BASE-179_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-179_opt_A.jpg",
-          "images/IMG-BASE-179_opt_B.jpg",
-          "images/IMG-BASE-179_opt_C.jpg",
-          "images/IMG-BASE-179_opt_D.jpg"
+          "images/IMG-BASE-179_opt_A.webp",
+          "images/IMG-BASE-179_opt_B.webp",
+          "images/IMG-BASE-179_opt_C.webp",
+          "images/IMG-BASE-179_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35654,19 +35654,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-180_opt_A.jpg",
-        "B": "images/IMG-BASE-180_opt_B.jpg",
-        "C": "images/IMG-BASE-180_opt_C.jpg",
-        "D": "images/IMG-BASE-180_opt_D.jpg"
+        "A": "images/IMG-BASE-180_opt_A.webp",
+        "B": "images/IMG-BASE-180_opt_B.webp",
+        "C": "images/IMG-BASE-180_opt_C.webp",
+        "D": "images/IMG-BASE-180_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-180_opt_A.jpg",
-          "images/IMG-BASE-180_opt_B.jpg",
-          "images/IMG-BASE-180_opt_C.jpg",
-          "images/IMG-BASE-180_opt_D.jpg"
+          "images/IMG-BASE-180_opt_A.webp",
+          "images/IMG-BASE-180_opt_B.webp",
+          "images/IMG-BASE-180_opt_C.webp",
+          "images/IMG-BASE-180_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35723,19 +35723,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-181_opt_A.jpg",
-        "B": "images/IMG-BASE-181_opt_B.jpg",
-        "C": "images/IMG-BASE-181_opt_C.jpg",
-        "D": "images/IMG-BASE-181_opt_D.jpg"
+        "A": "images/IMG-BASE-181_opt_A.webp",
+        "B": "images/IMG-BASE-181_opt_B.webp",
+        "C": "images/IMG-BASE-181_opt_C.webp",
+        "D": "images/IMG-BASE-181_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-181_opt_A.jpg",
-          "images/IMG-BASE-181_opt_B.jpg",
-          "images/IMG-BASE-181_opt_C.jpg",
-          "images/IMG-BASE-181_opt_D.jpg"
+          "images/IMG-BASE-181_opt_A.webp",
+          "images/IMG-BASE-181_opt_B.webp",
+          "images/IMG-BASE-181_opt_C.webp",
+          "images/IMG-BASE-181_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35790,14 +35790,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-182_stem.jpg"
+        "images/IMG-BASE-182_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-182_stem.jpg"
+          "images/IMG-BASE-182_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -35854,19 +35854,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-183_opt_A.jpg",
-        "B": "images/IMG-BASE-183_opt_B.jpg",
-        "C": "images/IMG-BASE-183_opt_C.jpg",
-        "D": "images/IMG-BASE-183_opt_D.jpg"
+        "A": "images/IMG-BASE-183_opt_A.webp",
+        "B": "images/IMG-BASE-183_opt_B.webp",
+        "C": "images/IMG-BASE-183_opt_C.webp",
+        "D": "images/IMG-BASE-183_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-183_opt_A.jpg",
-          "images/IMG-BASE-183_opt_B.jpg",
-          "images/IMG-BASE-183_opt_C.jpg",
-          "images/IMG-BASE-183_opt_D.jpg"
+          "images/IMG-BASE-183_opt_A.webp",
+          "images/IMG-BASE-183_opt_B.webp",
+          "images/IMG-BASE-183_opt_C.webp",
+          "images/IMG-BASE-183_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-183-184-185-186",
@@ -35923,19 +35923,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-184_opt_A.jpg",
-        "B": "images/IMG-BASE-184_opt_B.jpg",
-        "C": "images/IMG-BASE-184_opt_C.jpg",
-        "D": "images/IMG-BASE-184_opt_D.jpg"
+        "A": "images/IMG-BASE-184_opt_A.webp",
+        "B": "images/IMG-BASE-184_opt_B.webp",
+        "C": "images/IMG-BASE-184_opt_C.webp",
+        "D": "images/IMG-BASE-184_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-184_opt_A.jpg",
-          "images/IMG-BASE-184_opt_B.jpg",
-          "images/IMG-BASE-184_opt_C.jpg",
-          "images/IMG-BASE-184_opt_D.jpg"
+          "images/IMG-BASE-184_opt_A.webp",
+          "images/IMG-BASE-184_opt_B.webp",
+          "images/IMG-BASE-184_opt_C.webp",
+          "images/IMG-BASE-184_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-183-184-185-186",
@@ -35992,19 +35992,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-185_opt_A.jpg",
-        "B": "images/IMG-BASE-185_opt_B.jpg",
-        "C": "images/IMG-BASE-185_opt_C.jpg",
-        "D": "images/IMG-BASE-185_opt_D.jpg"
+        "A": "images/IMG-BASE-185_opt_A.webp",
+        "B": "images/IMG-BASE-185_opt_B.webp",
+        "C": "images/IMG-BASE-185_opt_C.webp",
+        "D": "images/IMG-BASE-185_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-185_opt_A.jpg",
-          "images/IMG-BASE-185_opt_B.jpg",
-          "images/IMG-BASE-185_opt_C.jpg",
-          "images/IMG-BASE-185_opt_D.jpg"
+          "images/IMG-BASE-185_opt_A.webp",
+          "images/IMG-BASE-185_opt_B.webp",
+          "images/IMG-BASE-185_opt_C.webp",
+          "images/IMG-BASE-185_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-183-184-185-186",
@@ -36061,19 +36061,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-186_opt_A.jpg",
-        "B": "images/IMG-BASE-186_opt_B.jpg",
-        "C": "images/IMG-BASE-186_opt_C.jpg",
-        "D": "images/IMG-BASE-186_opt_D.jpg"
+        "A": "images/IMG-BASE-186_opt_A.webp",
+        "B": "images/IMG-BASE-186_opt_B.webp",
+        "C": "images/IMG-BASE-186_opt_C.webp",
+        "D": "images/IMG-BASE-186_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-186_opt_A.jpg",
-          "images/IMG-BASE-186_opt_B.jpg",
-          "images/IMG-BASE-186_opt_C.jpg",
-          "images/IMG-BASE-186_opt_D.jpg"
+          "images/IMG-BASE-186_opt_A.webp",
+          "images/IMG-BASE-186_opt_B.webp",
+          "images/IMG-BASE-186_opt_C.webp",
+          "images/IMG-BASE-186_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-183-184-185-186",
@@ -36127,14 +36127,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-187_stem.jpg"
+        "images/IMG-BASE-187_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-187_stem.jpg"
+          "images/IMG-BASE-187_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-187-188-189",
@@ -36188,14 +36188,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-188_stem.jpg"
+        "images/IMG-BASE-188_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-188_stem.jpg"
+          "images/IMG-BASE-188_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-187-188-189",
@@ -36248,14 +36248,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-189_stem.jpg"
+        "images/IMG-BASE-189_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-189_stem.jpg"
+          "images/IMG-BASE-189_stem.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-187-188-189",
@@ -36308,14 +36308,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-190_stem.jpg"
+        "images/IMG-BASE-190_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-190_stem.jpg"
+          "images/IMG-BASE-190_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -36370,19 +36370,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-191_opt_A.jpg",
-        "B": "images/IMG-BASE-191_opt_B.jpg",
-        "C": "images/IMG-BASE-191_opt_C.jpg",
-        "D": "images/IMG-BASE-191_opt_D.jpg"
+        "A": "images/IMG-BASE-191_opt_A.webp",
+        "B": "images/IMG-BASE-191_opt_B.webp",
+        "C": "images/IMG-BASE-191_opt_C.webp",
+        "D": "images/IMG-BASE-191_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-191_opt_A.jpg",
-          "images/IMG-BASE-191_opt_B.jpg",
-          "images/IMG-BASE-191_opt_C.jpg",
-          "images/IMG-BASE-191_opt_D.jpg"
+          "images/IMG-BASE-191_opt_A.webp",
+          "images/IMG-BASE-191_opt_B.webp",
+          "images/IMG-BASE-191_opt_C.webp",
+          "images/IMG-BASE-191_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-191-192",
@@ -36437,19 +36437,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-192_opt_A.jpg",
-        "B": "images/IMG-BASE-192_opt_B.jpg",
-        "C": "images/IMG-BASE-192_opt_C.jpg",
-        "D": "images/IMG-BASE-192_opt_D.jpg"
+        "A": "images/IMG-BASE-192_opt_A.webp",
+        "B": "images/IMG-BASE-192_opt_B.webp",
+        "C": "images/IMG-BASE-192_opt_C.webp",
+        "D": "images/IMG-BASE-192_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-192_opt_A.jpg",
-          "images/IMG-BASE-192_opt_B.jpg",
-          "images/IMG-BASE-192_opt_C.jpg",
-          "images/IMG-BASE-192_opt_D.jpg"
+          "images/IMG-BASE-192_opt_A.webp",
+          "images/IMG-BASE-192_opt_B.webp",
+          "images/IMG-BASE-192_opt_C.webp",
+          "images/IMG-BASE-192_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-191-192",
@@ -36504,14 +36504,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-193_stem.jpg"
+        "images/IMG-BASE-193_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-193_stem.jpg"
+          "images/IMG-BASE-193_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -36564,14 +36564,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-194_stem.jpg"
+        "images/IMG-BASE-194_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-194_stem.jpg"
+          "images/IMG-BASE-194_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -36628,19 +36628,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-195_opt_A.jpg",
-        "B": "images/IMG-BASE-195_opt_B.jpg",
-        "C": "images/IMG-BASE-195_opt_C.jpg",
-        "D": "images/IMG-BASE-195_opt_D.jpg"
+        "A": "images/IMG-BASE-195_opt_A.webp",
+        "B": "images/IMG-BASE-195_opt_B.webp",
+        "C": "images/IMG-BASE-195_opt_C.webp",
+        "D": "images/IMG-BASE-195_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-195_opt_A.jpg",
-          "images/IMG-BASE-195_opt_B.jpg",
-          "images/IMG-BASE-195_opt_C.jpg",
-          "images/IMG-BASE-195_opt_D.jpg"
+          "images/IMG-BASE-195_opt_A.webp",
+          "images/IMG-BASE-195_opt_B.webp",
+          "images/IMG-BASE-195_opt_C.webp",
+          "images/IMG-BASE-195_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -36695,19 +36695,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-196_opt_A.jpg",
-        "B": "images/IMG-BASE-196_opt_B.jpg",
-        "C": "images/IMG-BASE-196_opt_C.jpg",
-        "D": "images/IMG-BASE-196_opt_D.jpg"
+        "A": "images/IMG-BASE-196_opt_A.webp",
+        "B": "images/IMG-BASE-196_opt_B.webp",
+        "C": "images/IMG-BASE-196_opt_C.webp",
+        "D": "images/IMG-BASE-196_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-196_opt_A.jpg",
-          "images/IMG-BASE-196_opt_B.jpg",
-          "images/IMG-BASE-196_opt_C.jpg",
-          "images/IMG-BASE-196_opt_D.jpg"
+          "images/IMG-BASE-196_opt_A.webp",
+          "images/IMG-BASE-196_opt_B.webp",
+          "images/IMG-BASE-196_opt_C.webp",
+          "images/IMG-BASE-196_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -36762,19 +36762,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-197_opt_A.jpg",
-        "B": "images/IMG-BASE-197_opt_B.jpg",
-        "C": "images/IMG-BASE-197_opt_C.jpg",
-        "D": "images/IMG-BASE-197_opt_D.jpg"
+        "A": "images/IMG-BASE-197_opt_A.webp",
+        "B": "images/IMG-BASE-197_opt_B.webp",
+        "C": "images/IMG-BASE-197_opt_C.webp",
+        "D": "images/IMG-BASE-197_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-197_opt_A.jpg",
-          "images/IMG-BASE-197_opt_B.jpg",
-          "images/IMG-BASE-197_opt_C.jpg",
-          "images/IMG-BASE-197_opt_D.jpg"
+          "images/IMG-BASE-197_opt_A.webp",
+          "images/IMG-BASE-197_opt_B.webp",
+          "images/IMG-BASE-197_opt_C.webp",
+          "images/IMG-BASE-197_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-128-197-198-199-201",
@@ -36829,19 +36829,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-198_opt_A.jpg",
-        "B": "images/IMG-BASE-198_opt_B.jpg",
-        "C": "images/IMG-BASE-198_opt_C.jpg",
-        "D": "images/IMG-BASE-198_opt_D.jpg"
+        "A": "images/IMG-BASE-198_opt_A.webp",
+        "B": "images/IMG-BASE-198_opt_B.webp",
+        "C": "images/IMG-BASE-198_opt_C.webp",
+        "D": "images/IMG-BASE-198_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-198_opt_A.jpg",
-          "images/IMG-BASE-198_opt_B.jpg",
-          "images/IMG-BASE-198_opt_C.jpg",
-          "images/IMG-BASE-198_opt_D.jpg"
+          "images/IMG-BASE-198_opt_A.webp",
+          "images/IMG-BASE-198_opt_B.webp",
+          "images/IMG-BASE-198_opt_C.webp",
+          "images/IMG-BASE-198_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-128-197-198-199-201",
@@ -36896,19 +36896,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-199_opt_A.jpg",
-        "B": "images/IMG-BASE-199_opt_B.jpg",
-        "C": "images/IMG-BASE-199_opt_C.jpg",
-        "D": "images/IMG-BASE-199_opt_D.jpg"
+        "A": "images/IMG-BASE-199_opt_A.webp",
+        "B": "images/IMG-BASE-199_opt_B.webp",
+        "C": "images/IMG-BASE-199_opt_C.webp",
+        "D": "images/IMG-BASE-199_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-199_opt_A.jpg",
-          "images/IMG-BASE-199_opt_B.jpg",
-          "images/IMG-BASE-199_opt_C.jpg",
-          "images/IMG-BASE-199_opt_D.jpg"
+          "images/IMG-BASE-199_opt_A.webp",
+          "images/IMG-BASE-199_opt_B.webp",
+          "images/IMG-BASE-199_opt_C.webp",
+          "images/IMG-BASE-199_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-128-197-198-199-201",
@@ -36962,19 +36962,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-200_opt_A.jpg",
-        "B": "images/IMG-BASE-200_opt_B.jpg",
-        "C": "images/IMG-BASE-200_opt_C.jpg",
-        "D": "images/IMG-BASE-200_opt_D.jpg"
+        "A": "images/IMG-BASE-200_opt_A.webp",
+        "B": "images/IMG-BASE-200_opt_B.webp",
+        "C": "images/IMG-BASE-200_opt_C.webp",
+        "D": "images/IMG-BASE-200_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-200_opt_A.jpg",
-          "images/IMG-BASE-200_opt_B.jpg",
-          "images/IMG-BASE-200_opt_C.jpg",
-          "images/IMG-BASE-200_opt_D.jpg"
+          "images/IMG-BASE-200_opt_A.webp",
+          "images/IMG-BASE-200_opt_B.webp",
+          "images/IMG-BASE-200_opt_C.webp",
+          "images/IMG-BASE-200_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -37028,19 +37028,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-201_opt_A.jpg",
-        "B": "images/IMG-BASE-201_opt_B.jpg",
-        "C": "images/IMG-BASE-201_opt_C.jpg",
-        "D": "images/IMG-BASE-201_opt_D.jpg"
+        "A": "images/IMG-BASE-201_opt_A.webp",
+        "B": "images/IMG-BASE-201_opt_B.webp",
+        "C": "images/IMG-BASE-201_opt_C.webp",
+        "D": "images/IMG-BASE-201_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-201_opt_A.jpg",
-          "images/IMG-BASE-201_opt_B.jpg",
-          "images/IMG-BASE-201_opt_C.jpg",
-          "images/IMG-BASE-201_opt_D.jpg"
+          "images/IMG-BASE-201_opt_A.webp",
+          "images/IMG-BASE-201_opt_B.webp",
+          "images/IMG-BASE-201_opt_C.webp",
+          "images/IMG-BASE-201_opt_D.webp"
         ]
       },
       "duplicate_image_group": "DUP-IMG-BASE-128-197-198-199-201",
@@ -37094,19 +37094,19 @@
       "has_image": true,
       "images": [],
       "option_images": {
-        "A": "images/IMG-BASE-202_opt_A.jpg",
-        "B": "images/IMG-BASE-202_opt_B.jpg",
-        "C": "images/IMG-BASE-202_opt_C.jpg",
-        "D": "images/IMG-BASE-202_opt_D.jpg"
+        "A": "images/IMG-BASE-202_opt_A.webp",
+        "B": "images/IMG-BASE-202_opt_B.webp",
+        "C": "images/IMG-BASE-202_opt_C.webp",
+        "D": "images/IMG-BASE-202_opt_D.webp"
       },
       "image_assets": {
         "has_image": true,
         "image_mode": "options",
         "files": [
-          "images/IMG-BASE-202_opt_A.jpg",
-          "images/IMG-BASE-202_opt_B.jpg",
-          "images/IMG-BASE-202_opt_C.jpg",
-          "images/IMG-BASE-202_opt_D.jpg"
+          "images/IMG-BASE-202_opt_A.webp",
+          "images/IMG-BASE-202_opt_B.webp",
+          "images/IMG-BASE-202_opt_C.webp",
+          "images/IMG-BASE-202_opt_D.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -37165,14 +37165,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-203_stem.jpg"
+        "images/IMG-BASE-203_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-203_stem.jpg"
+          "images/IMG-BASE-203_stem.webp"
         ]
       },
       "duplicate_image_group": null,
@@ -37225,14 +37225,14 @@
       "score_value": 4,
       "has_image": true,
       "images": [
-        "images/IMG-BASE-204_stem.jpg"
+        "images/IMG-BASE-204_stem.webp"
       ],
       "option_images": {},
       "image_assets": {
         "has_image": true,
         "image_mode": "stem",
         "files": [
-          "images/IMG-BASE-204_stem.jpg"
+          "images/IMG-BASE-204_stem.webp"
         ]
       },
       "duplicate_image_group": null,

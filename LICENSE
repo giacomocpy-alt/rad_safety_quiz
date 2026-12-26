@@ -21,8 +21,8 @@ This repository uses separate licenses for **source code**, **original study ana
 - **Scope / 适用范围**:
   - Original question-by-question explanations, key knowledge points, regulatory references, 2026 regulation/dispute notes, and image-deduplication groupings authored in `questions_classified_with_analysis.json`, `questions_data.js`, and `readme.md`.
   - Author's AI-assisted redrawn diagrams of main indoor radon sources (`新版室内氡的主要来源示意图`, 2 files):
-    - `images/IMG-BASE-119_opt_A.jpg`
-    - `images/IMG-BASE-161_stem.jpg`
+    - `images/IMG-BASE-119_opt_A.webp`
+    - `images/IMG-BASE-161_stem.webp`
     *(Note: Shared under CC BY-NC-SA 4.0 to the extent copyrightable under applicable law; otherwise provided for non-commercial personal study reference only.)*
 - **License Terms / 许可条款**: Licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)** — 署名-非商业性使用-相同方式共享 4.0 国际.
 - **Canonical Full Text / 完整协议原文**: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans (English: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en).
@@ -35,19 +35,19 @@ The original exam question stems, options, official answers, and the following i
 
 - **Unmodified Official Figures / 未改动官方原图** & **General Upscaled/Denoised Restorations / 常规超分、去噪与清晰度修复图**: All remaining files in `images/` not listed in Sections 2 or 4.
 - **Vector Redraws Based on Official Figures / 基于官方原图的高清矢量重绘（13 张）** (restoration for readability only; underlying diagrams follow the official question bank):
-  - `64Cu` 衰变纲图（6 张）: `IMG-BASE-002_stem.jpg`, `IMG-BASE-054_stem.jpg`, `IMG-BASE-055_stem.jpg`, `IMG-BASE-056_stem.jpg`, `IMG-BASE-057_stem.jpg`, `IMG-BASE-193_stem.jpg`
-  - `226Th → 222Ra` 衰变纲图（5 张）: `IMG-BASE-019_stem.jpg`, `IMG-BASE-020_stem.jpg`, `IMG-BASE-058_stem.jpg`, `IMG-BASE-059_stem.jpg`, `IMG-BASE-194_stem.jpg`
-  - 图 2-10 比结合能曲线（2 张）: `IMG-BASE-074_stem.jpg`, `IMG-BASE-075_stem.jpg`
+  - `64Cu` 衰变纲图（6 张）: `IMG-BASE-002_stem.webp`, `IMG-BASE-054_stem.webp`, `IMG-BASE-055_stem.webp`, `IMG-BASE-056_stem.webp`, `IMG-BASE-057_stem.webp`, `IMG-BASE-193_stem.webp`
+  - `226Th → 222Ra` 衰变纲图（5 张）: `IMG-BASE-019_stem.webp`, `IMG-BASE-020_stem.webp`, `IMG-BASE-058_stem.webp`, `IMG-BASE-059_stem.webp`, `IMG-BASE-194_stem.webp`
+  - 图 2-10 比结合能曲线（2 张）: `IMG-BASE-074_stem.webp`, `IMG-BASE-075_stem.webp`
 - **OCR Text Clarity Replacement & Local Repair Based on Official Figures / 基于官方原图的文字清晰化替换与局部修复（33 张）**:
-  - 射线穿透与屏蔽图（4 张）: `IMG-BASE-004_stem.jpg`, `IMG-BASE-005_stem.jpg`, `IMG-BASE-028_stem.jpg`, `IMG-BASE-104_stem.jpg`
-  - 核燃料循环流程图（1 张）: `IMG-BASE-027_opt_D.jpg`
-  - 常见辐射剂量对比图（4 张）: `IMG-BASE-041_opt_A.jpg`, `IMG-BASE-041_opt_B.jpg`, `IMG-BASE-041_opt_C.jpg`, `IMG-BASE-041_opt_D.jpg`
-  - 光电效应 / 俄歇效应 / 电子对效应示意图（6 张）: `IMG-BASE-066_opt_A.jpg`, `IMG-BASE-066_opt_B.jpg`, `IMG-BASE-066_opt_D.jpg`, `IMG-BASE-067_opt_A.jpg`, `IMG-BASE-067_opt_B.jpg`, `IMG-BASE-067_opt_D.jpg`
-  - α 粒子模型（1 张）: `IMG-BASE-068_opt_A.jpg`
-  - 外照射与内照射模式示意图（1 张）: `IMG-BASE-107_stem.jpg`
-  - X 射线相互作用 / 高速质子 / 中子示意图（9 张）: `IMG-BASE-128_opt_A.jpg`, `IMG-BASE-128_opt_C.jpg`, `IMG-BASE-128_opt_D.jpg`, `IMG-BASE-129_opt_C.jpg`, `IMG-BASE-129_opt_D.jpg`, `IMG-BASE-198_opt_A.jpg`, `IMG-BASE-198_opt_D.jpg`, `IMG-BASE-200_opt_D.jpg`, `IMG-BASE-201_opt_D.jpg`
-  - 闪烁体与光电倍增管原理图 / 正比计数器结构图（2 张）: `IMG-BASE-164_stem.jpg`, `IMG-BASE-166_opt_C.jpg`
-  - 生活中的放射性（陆地 / 空气，5 张）: `IMG-BASE-183_opt_B.jpg`, `IMG-BASE-184_opt_B.jpg`, `IMG-BASE-184_opt_C.jpg`, `IMG-BASE-185_opt_C.jpg`, `IMG-BASE-186_opt_B.jpg`
+  - 射线穿透与屏蔽图（4 张）: `IMG-BASE-004_stem.webp`, `IMG-BASE-005_stem.webp`, `IMG-BASE-028_stem.webp`, `IMG-BASE-104_stem.webp`
+  - 核燃料循环流程图（1 张）: `IMG-BASE-027_opt_D.webp`
+  - 常见辐射剂量对比图（4 张）: `IMG-BASE-041_opt_A.webp`, `IMG-BASE-041_opt_B.webp`, `IMG-BASE-041_opt_C.webp`, `IMG-BASE-041_opt_D.webp`
+  - 光电效应 / 俄歇效应 / 电子对效应示意图（6 张）: `IMG-BASE-066_opt_A.webp`, `IMG-BASE-066_opt_B.webp`, `IMG-BASE-066_opt_D.webp`, `IMG-BASE-067_opt_A.webp`, `IMG-BASE-067_opt_B.webp`, `IMG-BASE-067_opt_D.webp`
+  - α 粒子模型（1 张）: `IMG-BASE-068_opt_A.webp`
+  - 外照射与内照射模式示意图（1 张）: `IMG-BASE-107_stem.webp`
+  - X 射线相互作用 / 高速质子 / 中子示意图（9 张）: `IMG-BASE-128_opt_A.webp`, `IMG-BASE-128_opt_C.webp`, `IMG-BASE-128_opt_D.webp`, `IMG-BASE-129_opt_C.webp`, `IMG-BASE-129_opt_D.webp`, `IMG-BASE-198_opt_A.webp`, `IMG-BASE-198_opt_D.webp`, `IMG-BASE-200_opt_D.webp`, `IMG-BASE-201_opt_D.webp`
+  - 闪烁体与光电倍增管原理图 / 正比计数器结构图（2 张）: `IMG-BASE-164_stem.webp`, `IMG-BASE-166_opt_C.webp`
+  - 生活中的放射性（陆地 / 空气，5 张）: `IMG-BASE-183_opt_B.webp`, `IMG-BASE-184_opt_B.webp`, `IMG-BASE-184_opt_C.webp`, `IMG-BASE-185_opt_C.webp`, `IMG-BASE-186_opt_B.webp`
 
 ---
 
@@ -55,6 +55,6 @@ The original exam question stems, options, official answers, and the following i
 
 The following 3 Compton scattering diagram files (text sharpened and "反冲电子E" corrected to "反冲电子e⁻") are adapted from a published textbook figure and are **excluded** from `MITNC-1.0` and `CC BY-NC-SA 4.0`:
 
-- **Files / 涉及文件（3 张）**: `images/IMG-BASE-066_opt_C.jpg`, `images/IMG-BASE-067_opt_C.jpg`, `images/IMG-BASE-072_stem.jpg`
+- **Files / 涉及文件（3 张）**: `images/IMG-BASE-066_opt_C.webp`, `images/IMG-BASE-067_opt_C.webp`, `images/IMG-BASE-072_stem.webp`
 - **Source / 来源出处**: 吉强、洪洋 主编，《医学影像物理学》（第 4 版），人民卫生出版社，2016 年 11 月，ISBN 978-7-117-23600-3/R·23601。
 - **Rights & Take-Down / 版权归属与下架通道**: Copyright belongs to the original authors and People's Medical Publishing House (人民卫生出版社). Included solely for non-commercial personal exam study reference. If any rights holder believes that any image or material in this repository infringes their rights, please open an Issue in this repository; upon verification, the material will be promptly removed or replaced.
