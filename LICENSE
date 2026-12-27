@@ -20,9 +20,9 @@ This repository uses separate licenses for **source code**, **original study ana
 - **SPDX Identifier**: `CC-BY-NC-SA-4.0`
 - **Scope / 适用范围**:
   - Original question-by-question explanations, key knowledge points, regulatory references, 2026 regulation/dispute notes, and image-deduplication groupings authored in `questions_classified_with_analysis.json`, `questions_data.js`, and `readme.md`.
-  - Author's AI-assisted redrawn diagrams of main indoor radon sources (`新版室内氡的主要来源示意图`, 2 files):
-    - `images/IMG-BASE-119_opt_A.webp`
-    - `images/IMG-BASE-161_stem.webp`
+  - Author's AI-assisted redrawn diagrams (4 files):
+    - 新版室内氡的主要来源示意图（2 张）: `images/IMG-BASE-119_opt_A.webp`, `images/IMG-BASE-161_stem.webp`
+    - 宇宙射线大气簇射示意图（2 张）: `images/IMG-BASE-098_stem.webp`, `images/IMG-BASE-196_opt_A.webp`
     *(Note: Shared under CC BY-NC-SA 4.0 to the extent copyrightable under applicable law; otherwise provided for non-commercial personal study reference only.)*
 - **License Terms / 许可条款**: Licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)** — 署名-非商业性使用-相同方式共享 4.0 国际.
 - **Canonical Full Text / 完整协议原文**: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans (English: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en).
@@ -34,20 +34,48 @@ This repository uses separate licenses for **source code**, **original study ana
 The original exam question stems, options, official answers, and the following images under `images/` are sourced from the publicly released *《核技术利用辐射安全与防护考核试题库（2022 年 1 月版）》* by the Department of Radiation Source Safety Regulation, Ministry of Ecology and Environment of the People's Republic of China. Underlying copyright remains with the official publisher and is **not** licensed under `MITNC-1.0` or `CC BY-NC-SA 4.0`:
 
 - **Unmodified Official Figures / 未改动官方原图** & **General Upscaled/Denoised Restorations / 常规超分、去噪与清晰度修复图**: All remaining files in `images/` not listed in Sections 2 or 4.
-- **Vector Redraws Based on Official Figures / 基于官方原图的高清矢量重绘（13 张）** (restoration for readability only; underlying diagrams follow the official question bank):
+- **Vector Redraws Based on Official Figures / 基于官方原图的高清矢量重绘（43 张）** (restoration for readability only; underlying diagrams follow the official question bank):
   - `64Cu` 衰变纲图（6 张）: `IMG-BASE-002_stem.webp`, `IMG-BASE-054_stem.webp`, `IMG-BASE-055_stem.webp`, `IMG-BASE-056_stem.webp`, `IMG-BASE-057_stem.webp`, `IMG-BASE-193_stem.webp`
   - `226Th → 222Ra` 衰变纲图（5 张）: `IMG-BASE-019_stem.webp`, `IMG-BASE-020_stem.webp`, `IMG-BASE-058_stem.webp`, `IMG-BASE-059_stem.webp`, `IMG-BASE-194_stem.webp`
   - 图 2-10 比结合能曲线（2 张）: `IMG-BASE-074_stem.webp`, `IMG-BASE-075_stem.webp`
-- **OCR Text Clarity Replacement & Local Repair Based on Official Figures / 基于官方原图的文字清晰化替换与局部修复（33 张）**:
+  - 核素符号示意图（1 张）: `IMG-BASE-017_stem.webp`
+  - 胚胎受照辐射敏感性曲线（2 张）: `IMG-BASE-045_stem.webp`, `IMG-BASE-182_stem.webp`
+  - 确定性效应剂量-效应关系曲线（3 张）: `IMG-BASE-052_stem.webp`, `IMG-BASE-108_stem.webp`, `IMG-BASE-176_stem.webp`
+  - β 射线连续能谱图（1 张）: `IMG-BASE-053_stem.webp`
+  - 放射性核素指数衰变网格图（1 张）: `IMG-BASE-069_stem.webp`
+  - 氧-17 原子结构示意图（1 张）: `IMG-BASE-073_stem.webp`
+  - 玻尔-卢瑟福原子三轨道结构示意图（5 张）: `IMG-BASE-091_stem.webp`, `IMG-BASE-092_stem.webp`, `IMG-BASE-093_stem.webp`, `IMG-BASE-094_stem.webp`, `IMG-BASE-099_stem.webp`
+  - 原子组成基本粒子性质对比表（2 张）: `IMG-BASE-095_stem.webp`, `IMG-BASE-096_stem.webp`
+  - 氢同位素（氕、氘、氚）结构示意图（1 张）: `IMG-BASE-100_stem.webp`
+  - γ 射线发射原子示意图（1 张）: `IMG-BASE-102_stem.webp`
+  - 国际基本安全标准剂量限值表（1 张）: `IMG-BASE-113_stem.webp`
+  - 气体探测器工作区域曲线（1 张）: `IMG-BASE-126_stem.webp`
+  - γ 射线指数衰减与半值层曲线（3 张）: `IMG-BASE-187_stem.webp`, `IMG-BASE-188_stem.webp`, `IMG-BASE-189_stem.webp`
+  - α/β/γ 射线在电场与磁场中的偏转示意图（4 张）: `IMG-BASE-202_opt_A.webp`, `IMG-BASE-202_opt_B.webp`, `IMG-BASE-202_opt_C.webp`, `IMG-BASE-202_opt_D.webp`
+  - 电磁波谱（频率与波长）示意图（2 张）: `IMG-BASE-203_stem.webp`, `IMG-BASE-204_stem.webp`
+  - GB 18871 当心电离辐射警示标志（1 张）: `MAIN-PRAC-006_opt_A.webp`
+- **OCR Text Clarity Replacement & Local Repair Based on Official Figures / 基于官方原图的文字清晰化替换与局部修复（70 张）**:
   - 射线穿透与屏蔽图（4 张）: `IMG-BASE-004_stem.webp`, `IMG-BASE-005_stem.webp`, `IMG-BASE-028_stem.webp`, `IMG-BASE-104_stem.webp`
+  - 便携式辐射监测仪 / 个人剂量计显示屏读数图（5 张）: `IMG-BASE-010_stem.webp`, `IMG-BASE-011_stem.webp`, `IMG-BASE-013_stem.webp`, `IMG-BASE-014_stem.webp`, `IMG-BASE-016_stem.webp`
+  - α/β⁺/β⁻ 衰变、同质异能跃迁（137mBa→137Ba）与中子发射示意图（7 张）: `IMG-BASE-022_stem.webp`, `IMG-BASE-029_stem.webp`, `IMG-BASE-088_stem.webp`, `IMG-BASE-089_stem.webp`, `IMG-BASE-090_stem.webp`, `IMG-BASE-103_stem.webp`, `IMG-BASE-112_stem.webp`
   - 核燃料循环流程图（1 张）: `IMG-BASE-027_opt_D.webp`
   - 常见辐射剂量对比图（4 张）: `IMG-BASE-041_opt_A.webp`, `IMG-BASE-041_opt_B.webp`, `IMG-BASE-041_opt_C.webp`, `IMG-BASE-041_opt_D.webp`
+  - 射线皮肤穿透深度示意图（3 张）: `IMG-BASE-042_stem.webp`, `IMG-BASE-043_stem.webp`, `IMG-BASE-044_stem.webp`
   - 光电效应 / 俄歇效应 / 电子对效应示意图（6 张）: `IMG-BASE-066_opt_A.webp`, `IMG-BASE-066_opt_B.webp`, `IMG-BASE-066_opt_D.webp`, `IMG-BASE-067_opt_A.webp`, `IMG-BASE-067_opt_B.webp`, `IMG-BASE-067_opt_D.webp`
   - α 粒子模型（1 张）: `IMG-BASE-068_opt_A.webp`
-  - 外照射与内照射模式示意图（1 张）: `IMG-BASE-107_stem.webp`
-  - X 射线相互作用 / 高速质子 / 中子示意图（9 张）: `IMG-BASE-128_opt_A.webp`, `IMG-BASE-128_opt_C.webp`, `IMG-BASE-128_opt_D.webp`, `IMG-BASE-129_opt_C.webp`, `IMG-BASE-129_opt_D.webp`, `IMG-BASE-198_opt_A.webp`, `IMG-BASE-198_opt_D.webp`, `IMG-BASE-200_opt_D.webp`, `IMG-BASE-201_opt_D.webp`
+  - 碳原子结构标注示意图（4 张）: `IMG-BASE-078_stem.webp`, `IMG-BASE-079_stem.webp`, `IMG-BASE-080_stem.webp`, `IMG-BASE-081_stem.webp`
+  - 外照射与内照射模式示意图（2 张）: `IMG-BASE-107_stem.webp`, `IMG-BASE-174_stem.webp`
+  - 核子皮带秤 / 核子料位计示意图（2 张）: `IMG-BASE-119_opt_B.webp`, `IMG-BASE-157_stem.webp`
+  - X 射线相互作用 / 高速质子 / 中子示意图（13 张）: `IMG-BASE-128_opt_A.webp`, `IMG-BASE-128_opt_C.webp`, `IMG-BASE-128_opt_D.webp`, `IMG-BASE-129_opt_C.webp`, `IMG-BASE-129_opt_D.webp`, `IMG-BASE-197_opt_C.webp`, `IMG-BASE-198_opt_A.webp`, `IMG-BASE-198_opt_C.webp`, `IMG-BASE-198_opt_D.webp`, `IMG-BASE-199_opt_C.webp`, `IMG-BASE-200_opt_D.webp`, `IMG-BASE-201_opt_A.webp`, `IMG-BASE-201_opt_D.webp`
+  - 辐射事故应急警戒区示意图 / 辐射设施控制室照片（2 张）: `IMG-BASE-140_stem.webp`, `IMG-BASE-152_stem.webp`
   - 闪烁体与光电倍增管原理图 / 正比计数器结构图（2 张）: `IMG-BASE-164_stem.webp`, `IMG-BASE-166_opt_C.webp`
+  - 射线磁场偏转示意图（2 张）: `IMG-BASE-165_stem.webp`, `IMG-BASE-190_stem.webp`
+  - 全身瞬间受照剂量效应标尺（修正「计量」→「剂量」，2 张）: `IMG-BASE-175_stem.webp`, `MAIN-PRAC-067_stem.webp`
+  - 辐射急性症状示意图（1 张）: `IMG-BASE-180_opt_A.webp`
   - 生活中的放射性（陆地 / 空气，5 张）: `IMG-BASE-183_opt_B.webp`, `IMG-BASE-184_opt_B.webp`, `IMG-BASE-184_opt_C.webp`, `IMG-BASE-185_opt_C.webp`, `IMG-BASE-186_opt_B.webp`
+  - X 射线机房平面布局示意图（1 张）: `MAIN-PRAC-005_stem.webp`
+  - DNA 损伤生物效应流程图（1 张）: `MAIN-PRAC-074_stem.webp`
+  - 电离辐射对 DNA 直接作用与间接作用示意图（2 张）: `MAIN-PRAC-075_stem.webp`, `MAIN-PRAC-076_stem.webp`
 
 ---
 
