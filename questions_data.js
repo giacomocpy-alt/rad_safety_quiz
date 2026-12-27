@@ -61,7 +61,7 @@ window.__QUESTION_BANK_DATA__ = {
     "questions_with_images": 224,
     "total_image_files": 398,
     "image_dir": "images/",
-    "image_format": "jpg",
+    "image_format": "webp",
     "explanation_status": "completed",
     "generated_date": "2026-12-26",
     "dispute_audit_baseline": "2026-12（已同步2026年第44号公告《射线装置分类办法》5题细化说明；含GB 18871-2002/ICRP 118、GBZ 130-2020等）"
@@ -31838,7 +31838,8 @@ window.__QUESTION_BANK_DATA__ = {
       "number": 121,
       "source_pages": [
         70,
-        71
+        71,
+        72
       ],
       "stem": "下列探测器中属于半导体探测器有（ ）。",
       "options": {
@@ -33213,7 +33214,8 @@ window.__QUESTION_BANK_DATA__ = {
       "number": 142,
       "source_pages": [
         87,
-        88
+        88,
+        89
       ],
       "stem": "放射性物质进入体内的途径主要（ ）等。",
       "options": {
@@ -33419,7 +33421,8 @@ window.__QUESTION_BANK_DATA__ = {
       "number": 145,
       "source_pages": [
         91,
-        92
+        92,
+        93
       ],
       "stem": "常用的中子屏蔽材料有（ ）。",
       "options": {
@@ -35484,7 +35487,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 178,
       "source_pages": [
-        113
+        113,
+        114
       ],
       "stem": "不同的细胞具有不同的辐射敏感性，不同的组织也具有不同的敏感性，下列属于中度敏感的组织或是器官有（ ）。",
       "options": {
@@ -36663,7 +36667,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 196,
       "source_pages": [
-        130
+        130,
+        131
       ],
       "stem": "电离辐射是指其携带的能量足以使物质原子或分子中的电子成为自由态，从而使这些原子或分子发生电离现象的辐射。下列属于电离辐射的是（ ）。",
       "options": {
@@ -36730,7 +36735,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 197,
       "source_pages": [
-        131
+        131,
+        132
       ],
       "stem": "电离辐射分为直接电离辐射和间接电离辐射。下列属于直接电离辐射的有（ ）。",
       "options": {
@@ -36797,7 +36803,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 198,
       "source_pages": [
-        132
+        132,
+        133
       ],
       "stem": "间接电离辐射是能够释放出直接电离粒子或引起核反应的非带电粒子，如（ ）等。",
       "options": {
@@ -36864,7 +36871,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 199,
       "source_pages": [
-        133
+        133,
+        134
       ],
       "stem": "直接电离辐射是指那些具有足够大的动能，通过碰撞就能引起物质的分子、原子电离的带电粒子，如（ ）等。",
       "options": {
@@ -36931,7 +36939,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 200,
       "source_pages": [
-        134
+        134,
+        135
       ],
       "stem": "电离辐射种类很多，包括带电粒子和不带电粒子。不带电粒子有（ ）。",
       "options": {
@@ -36997,7 +37006,8 @@ window.__QUESTION_BANK_DATA__ = {
       "category": "电离辐射安全与防护基础-图片题",
       "number": 201,
       "source_pages": [
-        135
+        135,
+        136
       ],
       "stem": "电离辐射种类很多，包括带电粒子和不带电粒子。带电粒子有（ ）。",
       "options": {
