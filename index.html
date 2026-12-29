@@ -540,7 +540,7 @@
       loadState() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
-          this.state = raw ? Object.assign({}, DEFAULT_STATE, JSON.parse(raw)) : JSON.parse(JSON.stringify(DEFAULT_STATE));
+          this.state = raw ? this.sanitizeState(JSON.parse(raw)) : JSON.parse(JSON.stringify(DEFAULT_STATE));
         } catch (e) {
           this.state = JSON.parse(JSON.stringify(DEFAULT_STATE));
         }
@@ -552,6 +552,78 @@
         } catch (e) {
           this.toast("本地存储空间不足，请导出备份");
         }
+      },
+
+      // Rebuild state from untrusted data (localStorage / imported file) using a strict whitelist.
+      // Fixes: stored XSS via imported fields, crash on wrong types, shared references with DEFAULT_STATE.
+      sanitizeState(src) {
+        const st = JSON.parse(JSON.stringify(DEFAULT_STATE));
+        if (!src || typeof src !== "object" || Array.isArray(src)) return st;
+        const isObj = v => !!v && typeof v === "object" && !Array.isArray(v);
+        const num = (v, d = 0) => (typeof v === "number" && Number.isFinite(v)) ? v : d;
+        const safeId = id => typeof id === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(id)
+          && id !== "__proto__" && id !== "constructor" && id !== "prototype";
+        const keys = v => Array.isArray(v) ? v.filter(k => typeof k === "string" && /^[A-Z]$/.test(k)).slice(0, 10) : [];
+        const entries = v => isObj(v) ? Object.entries(v).filter(([id]) => safeId(id)) : [];
+
+        st.theme = src.theme === "dark" ? "dark" : "light";
+        st.fontScale = [0.92, 1, 1.12, 1.25].includes(src.fontScale) ? src.fontScale : 1;
+        st.shuffleOptions = src.shuffleOptions === true;
+        st.autoNext = src.autoNext === true;
+        st.useSuggestedAnswer = src.useSuggestedAnswer === true;
+        st.autoRemoveStreak = [0, 1, 2, 3].includes(src.autoRemoveStreak) ? src.autoRemoveStreak : DEFAULT_STATE.autoRemoveStreak;
+
+        for (const [id, p] of entries(src.progress)) {
+          if (!isObj(p)) continue;
+          st.progress[id] = {
+            attempts: num(p.attempts), wrongCount: num(p.wrongCount), correctStreak: num(p.correctStreak),
+            lastAnswer: keys(p.lastAnswer), lastCorrect: p.lastCorrect === true, updatedAt: num(p.updatedAt)
+          };
+        }
+        for (const [id, m] of entries(src.mistakes)) {
+          if (!isObj(m)) continue;
+          st.mistakes[id] = { wrongCount: num(m.wrongCount), streak: num(m.streak), addedAt: num(m.addedAt) };
+        }
+        for (const [id, v] of entries(src.favorites)) {
+          if (v) st.favorites[id] = true;
+        }
+        for (const [id, n] of entries(src.notes)) {
+          if (typeof n === "string" && n.trim()) st.notes[id] = n.slice(0, 5000);
+        }
+        for (const m of MODULES) {
+          const b = isObj(src.bookmarks) ? src.bookmarks[m.key] : undefined;
+          if (Number.isInteger(b) && b >= 0) st.bookmarks[m.key] = b;
+        }
+
+        const SUBJECTS = { law: "法律法规", base: "防护基础", practice: "专业实务" };
+        const STATUSES = ["correct", "partial", "wrong"];
+        st.examHistory = (Array.isArray(src.examHistory) ? src.examHistory : []).filter(isObj).slice(0, 100).map(e => {
+          const subjectStats = {};
+          for (const [code, name] of Object.entries(SUBJECTS)) {
+            const s = isObj(e.subjectStats) && isObj(e.subjectStats[code]) ? e.subjectStats[code] : {};
+            subjectStats[code] = { name, score: num(s.score), max: num(s.max), correct: num(s.correct), total: num(s.total) };
+          }
+          const date = typeof e.date === "string" && !isNaN(Date.parse(e.date)) ? e.date : new Date(0).toISOString();
+          return {
+            id: String(e.id == null ? "" : e.id).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 64) || ("EX-" + Math.random().toString(36).slice(2)),
+            date,
+            durationSec: num(e.durationSec),
+            totalScore: num(e.totalScore),
+            maxScore: num(e.maxScore, 120),
+            passed: e.passed === true,
+            timeout: e.timeout === true,
+            subjectStats,
+            items: (Array.isArray(e.items) ? e.items : []).filter(it => isObj(it) && safeId(it.id)).slice(0, 200).map(it => ({
+              id: it.id,
+              selected: keys(it.selected),
+              targetAnswer: keys(it.targetAnswer),
+              score: num(it.score),
+              maxScore: num(it.maxScore),
+              status: STATUSES.includes(it.status) ? it.status : "wrong"
+            }))
+          };
+        });
+        return st;
       },
 
       applyAppearance() {
@@ -1249,6 +1321,7 @@
 
       importProgress(file) {
         if (!file) return;
+        if (!confirm("仅可导入你自己导出的备份文件，请勿导入他人发送的记录文件。\n导入将覆盖本机当前的全部学习记录，确定继续吗？")) return;
         const reader = new FileReader();
         reader.onload = () => {
           try {
@@ -1258,33 +1331,13 @@
               this.toast("文件格式不正确，请选择导出的学习记录 JSON");
               return;
             }
-            this.state = Object.assign({}, DEFAULT_STATE, st);
+            this.state = this.sanitizeState(st);
             this.saveState();
             this.applyAppearance();
             this.toast("学习记录导入恢复成功！");
             this.render();
           } catch (e) {
             this.toast("JSON 解析失败：" + e.message);
-          }
-        };
-        reader.readAsText(file, "utf-8");
-      },
-
-      importCustomBank(file) {
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            const parsed = JSON.parse(reader.result);
-            if (!Array.isArray(parsed.questions)) {
-              this.toast("题库 JSON 缺少 questions 数组");
-              return;
-            }
-            this.setBankData(parsed);
-            this.toast(`已成功载入自定义题库（${parsed.questions.length} 题）`);
-            this.render();
-          } catch (e) {
-            this.toast("题库 JSON 解析失败");
           }
         };
         reader.readAsText(file, "utf-8");
@@ -1333,20 +1386,29 @@
           root.innerHTML = `
             <div class="card" style="text-align:center; padding:36px 20px;">
               <h2>未能自动加载题库文件</h2>
-              <p class="muted">请确保 <code>questions_classified_with_analysis.json</code> 与 <code>questions_data.js</code> 位于本页面同级目录，或点击下方手动选择 JSON 文件载入。</p>
-              <label class="btn btn-primary mt-2" style="cursor:pointer;">
-                选择本地题库 JSON
-                <input type="file" accept=".json" style="display:none" onchange="app.importCustomBank(this.files[0])">
-              </label>
+              <p class="muted">请确保 <code>questions_classified_with_analysis.json</code> 与 <code>questions_data.js</code> 位于本页面同级目录后刷新页面。</p>
             </div>`;
           return;
         }
-        if (this.view === "home") root.innerHTML = this.renderHome();
-        else if (this.view === "study") root.innerHTML = this.renderStudy();
-        else if (this.view === "quiz") root.innerHTML = this.renderQuiz();
-        else if (this.view === "mistakes") root.innerHTML = this.renderMistakes();
-        else if (this.view === "history") root.innerHTML = this.renderHistory();
-        else if (this.view === "settings") root.innerHTML = this.renderSettings();
+        try {
+          if (this.view === "home") root.innerHTML = this.renderHome();
+          else if (this.view === "study") root.innerHTML = this.renderStudy();
+          else if (this.view === "quiz") root.innerHTML = this.renderQuiz();
+          else if (this.view === "mistakes") root.innerHTML = this.renderMistakes();
+          else if (this.view === "history") root.innerHTML = this.renderHistory();
+          else if (this.view === "settings") root.innerHTML = this.renderSettings();
+        } catch (e) {
+          console.error(e);
+          root.innerHTML = `
+            <div class="card" style="text-align:center; padding:36px 20px;">
+              <h2>页面渲染出错</h2>
+              <p class="muted">本机学习记录可能已损坏。建议先导出备份，再重置本机记录。</p>
+              <div class="flex-gap" style="justify-content:center;">
+                <button class="btn btn-outline" onclick="app.exportProgress()">⬇ 导出备份</button>
+                <button class="btn btn-danger" onclick="app.clearAllData()">🗑 重置本机记录</button>
+              </div>
+            </div>`;
+        }
       },
 
       renderHome() {
@@ -1882,10 +1944,7 @@
                   ⬆ 导入恢复学习记录（JSON）
                   <input type="file" accept=".json" style="display:none" onchange="app.importProgress(this.files[0]); this.value='';">
                 </label>
-                <label class="btn btn-outline" style="cursor:pointer;">
-                  📂 手动载入新版题库 JSON
-                  <input type="file" accept=".json" style="display:none" onchange="app.importCustomBank(this.files[0]); this.value='';">
-                </label>
+                <div class="muted" style="font-size:0.82em;">⚠️ 仅导入自己导出的备份，请勿导入他人发送的记录文件。</div>
                 <button class="btn btn-danger" style="margin-top:8px;" onclick="app.clearAllData()">🗑 清空本机全部学习记录</button>
               </div>
               <div class="muted mt-3" style="font-size:0.8em;">
